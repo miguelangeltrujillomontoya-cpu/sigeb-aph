@@ -13,7 +13,7 @@ import * as INV from './inventario.js';
 import * as ENV from './envio.js';
 import { entregarArchivo, esIOS, enPantallaInicio } from './plataforma.js';
 
-const VERSION_APP = '0.2.0';
+const VERSION_APP = '0.2.3';
 let actual = null;                 // APH abierto
 let sucio = false;                 // hay cambios del APH abierto sin guardar
 let repintarActual = () => {};
@@ -755,8 +755,8 @@ async function vistaConfig() {
   const uso = navigator.storage?.estimate ? await navigator.storage.estimate() : null;
 
   const e = {
-    nombre: h('input', { type: 'text', placeholder: 'Ej.: Celular ambulancia PTT-511' }),
-    codigo: h('input', { type: 'text', maxlength: '4', placeholder: 'C1', autocapitalize: 'characters' }),
+    nombre: h('input', { type: 'text', placeholder: esIOS() ? 'Ej.: iPhone ambulancia PTT-511' : 'Ej.: Celular ambulancia PTT-511' }),
+    codigo: h('input', { type: 'text', maxlength: '4', placeholder: 'Ej.: C1', autocapitalize: 'characters', autocomplete: 'off', spellcheck: 'false' }),
     ambulancia: h('select', {}, C.lista('ambulancias').map(a => h('option', { value: a.placa }, a.placa))),
     persona: h('select', {}, h('option', { value: '' }, '— Elija —'), C.lista('personal').map(p => h('option', { value: p.id }, C.etiqueta(p)))),
     medicoRegistrado: h('input', { type: 'checkbox' }),
@@ -770,7 +770,8 @@ async function vistaConfig() {
 
   const guardar = async () => {
     const codigo = e.codigo.value.trim().toUpperCase();
-    if (!e.nombre.value.trim() || !/^[A-Z0-9]{1,4}$/.test(codigo)) { aviso('Escriba el nombre y un código corto (letras/números, máx. 4)', 'error'); return false; }
+    if (!e.nombre.value.trim()) { aviso('Escriba un nombre para este celular (ej.: iPhone ambulancia PTT-511)', 'error'); e.nombre.focus(); return false; }
+    if (!/^[A-Z0-9]{1,4}$/.test(codigo)) { aviso('El código corto lleva de 1 a 4 letras o números, sin espacios (ej.: C1)', 'error'); e.codigo.focus(); return false; }
     const frase = e.frase.value.trim().toUpperCase();
     if (frase && !fraseValida(frase)) { aviso('La clave de la estación debe tener al menos 12 caracteres', 'error'); return false; }
     if (ajustes.frase && frase !== ajustes.frase && !(await confirmar('Cambiar clave',
@@ -787,6 +788,35 @@ async function vistaConfig() {
     return true;
   };
 
+  e.persona.id = 'cfg-persona';
+  const avisoSinPersonal = C.lista('personal').length ? null : h('div', { class: 'caja-error' },
+    'Todavía no hay personal en este celular. Toque "+ Agregar persona" y regístrese (los demás se pueden agregar después en Catálogos), o use "Restaurar un respaldo" (más abajo) con el respaldo de un celular ya configurado.');
+  const llenarPersonas = seleccion => {
+    e.persona.replaceChildren(h('option', { value: '' }, '— Elija —'), ...C.lista('personal').map(p => h('option', { value: p.id }, C.etiqueta(p))));
+    e.persona.value = seleccion || '';
+  };
+  async function agregarPersona() {
+    const rango = h('select', {}, ['Bombero', 'Cabo', 'Sargento', 'Subteniente', 'Teniente', 'Capitán', 'Voluntario', 'Otro'].map(r => h('option', { value: r }, r)));
+    const nombre = h('input', { type: 'text', autocapitalize: 'words', autocomplete: 'name', placeholder: 'Nombres y apellidos' });
+    const documento = h('input', { type: 'text', inputmode: 'numeric', autocomplete: 'off', placeholder: 'Opcional' });
+    const ok = await modal({
+      titulo: 'Agregar persona',
+      cuerpo: h('div', {},
+        h('label', { class: 'campo' }, h('span', { class: 'etiqueta' }, 'Rango'), rango),
+        h('label', { class: 'campo' }, h('span', { class: 'etiqueta' }, 'Nombre completo'), nombre),
+        h('label', { class: 'campo' }, h('span', { class: 'etiqueta' }, 'Cédula'), documento),
+        h('p', { class: 'ayuda' }, 'La firma y el PIN se registran después en Catálogos → Personal (o la primera vez que firme).')),
+      botones: [{ texto: 'Cancelar', valor: false }, { texto: 'Agregar', clase: 'primario', valor: true,
+        validar: () => { if (nombre.value.trim().split(/\s+/).length < 2) { aviso('Escriba nombre y apellido', 'error'); return false; } return true; } }],
+    });
+    if (!ok) return;
+    const item = await C.guardarItem({ tipo: 'personal', rango: rango.value === 'Otro' ? '' : rango.value,
+      nombre: nombre.value.trim().replace(/\s+/g, ' '), documento: documento.value.trim(), roles: [], activo: true });
+    llenarPersonas(item.id);
+    avisoSinPersonal?.remove();
+    aviso(`Se agregó a ${item.nombre}. Recuerde tocar "Guardar configuración".`, 'ok');
+  }
+
   const verFrase = h('button', { class: 'boton chico', type: 'button', onclick: () => {
     e.frase.type = e.frase.type === 'password' ? 'text' : 'password';
     verFrase.textContent = e.frase.type === 'password' ? 'Mostrar' : 'Ocultar';
@@ -795,20 +825,21 @@ async function vistaConfig() {
   const cuerpo = h('div', { class: 'form-config' },
     !ajustes.dispositivo && h('div', { class: 'caja-ok' }, 'Bienvenido. Primero identifique este celular.'),
     h('section', { class: 'grupo' }, h('h2', {}, 'Este celular'),
-      campo('Nombre del dispositivo', e.nombre),
-      campo('Código corto', e.codigo, 'Va en la referencia interna de cada registro (ej. C1-0007) y en el nombre del archivo. Distinto en cada celular.'),
+      campo('Nombre del celular', e.nombre, 'Cualquier nombre para reconocerlo: dónde se usa o de quién es.'),
+      campo('Código corto', e.codigo, 'De 1 a 4 letras o números, distinto en cada celular: C1, C2, C3… Va en la referencia de cada registro (C1-0007) y en el nombre del archivo que llega al PC, para saber de qué celular vino.'),
       campo('Ambulancia por defecto', e.ambulancia),
-      campo('Quién diligencia', e.persona, 'Queda como creador de los registros y como auxiliar por defecto.'),
-      !C.lista('personal').length && h('div', { class: 'caja-error' },
-        'Todavía no hay personal registrado. Guarde esta configuración y agréguelo en ',
-        h('a', { href: '#/catalogos/personal' }, 'Catálogos → Personal'),
-        ', o use "Restaurar un respaldo" (más abajo) con el respaldo de un celular ya configurado.'),
+      h('div', { class: 'campo' },
+        h('label', { class: 'etiqueta', for: 'cfg-persona' }, 'Quién diligencia'),
+        h('div', { class: 'con-boton' }, e.persona,
+          h('button', { class: 'boton chico secundario', type: 'button', onclick: agregarPersona }, '+ Agregar persona')),
+        h('span', { class: 'ayuda' }, 'La persona que usa este celular. Si no está en la lista, tóquela en "+ Agregar persona". Queda como creador de los registros y como auxiliar por defecto.')),
+      avisoSinPersonal,
       h('label', { class: 'campo fila-check' }, e.medicoRegistrado, ' Permitir que el médico receptor firme con su firma registrada + PIN'),
       h('p', { class: 'ayuda' }, 'Si se desactiva, el médico siempre firma en la pantalla (más seguro jurídicamente).')),
     h('section', { class: 'grupo' }, h('h2', {}, 'Envío al PC por WhatsApp'),
       h('label', { class: 'campo' }, h('span', { class: 'etiqueta' }, 'Clave de la estación'),
         h('div', { class: 'con-boton' }, e.frase, verFrase),
-        h('span', { class: 'ayuda' }, 'Cifra los archivos que salen por WhatsApp (son datos de salud). Debe ser la MISMA en todos los celulares y en el programa del PC. Nunca la mande por WhatsApp: dígala en persona.')),
+        h('span', { class: 'ayuda' }, 'Cifra los archivos que salen por WhatsApp (son datos de salud). Debe ser la MISMA en todos los celulares y en el programa del PC. En el primer celular toque «Generar una clave nueva» y anótela; en los demás escríbala igual. Nunca la mande por WhatsApp: dígala en persona.')),
       h('button', { class: 'boton secundario', type: 'button', onclick: async () => {
         if (e.frase.value && !(await confirmar('Generar clave', 'Ya hay una clave escrita. ¿Reemplazarla por una nueva?'))) return;
         e.frase.value = generarFrase(); e.frase.type = 'text'; verFrase.textContent = 'Ocultar';
