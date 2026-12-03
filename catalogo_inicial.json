@@ -1,0 +1,93 @@
+{
+  "_nota": "Catálogos con que arranca un celular nuevo. El personal va vacío en la versión publicada: regístrelo en Catálogos o restaure un respaldo de un celular ya configurado.",
+  "ambulancias": [
+    {
+      "placa": "PTT-511",
+      "codigo": "M-10",
+      "servicio": "TAB"
+    }
+  ],
+  "destinos": [
+    {
+      "nombre": "Hospital San Antonio"
+    }
+  ],
+  "entidades": [
+    {
+      "nombre": "Fomag"
+    },
+    {
+      "nombre": "Nueva EPS"
+    },
+    {
+      "nombre": "Asmet Salud"
+    },
+    {
+      "nombre": "Sanitas"
+    },
+    {
+      "nombre": "Salud Total"
+    },
+    {
+      "nombre": "SOAT"
+    },
+    {
+      "nombre": "ARL"
+    },
+    {
+      "nombre": "Particular"
+    }
+  ],
+  "insumos": [
+    {
+      "nombre": "Guantes de examen (par)",
+      "valor": 0
+    },
+    {
+      "nombre": "Tapabocas",
+      "valor": 0
+    },
+    {
+      "nombre": "Gasas",
+      "valor": 0
+    },
+    {
+      "nombre": "Oxígeno (litros)",
+      "valor": 0
+    },
+    {
+      "nombre": "Cánula nasal",
+      "valor": 0
+    },
+    {
+      "nombre": "Máscara de no reinhalación",
+      "valor": 0
+    },
+    {
+      "nombre": "Collar cervical",
+      "valor": 0
+    },
+    {
+      "nombre": "Venda elástica",
+      "valor": 0
+    },
+    {
+      "nombre": "Solución salina 500 ml",
+      "valor": 0
+    },
+    {
+      "nombre": "Equipo de macrogoteo",
+      "valor": 0
+    },
+    {
+      "nombre": "Catéter intravenoso",
+      "valor": 0
+    },
+    {
+      "nombre": "Electrodos",
+      "valor": 0
+    }
+  ],
+  "personal": [],
+  "medicos": []
+}

@@ -1,0 +1,1759 @@
+{
+ "id": "ptt511",
+ "version": 1,
+ "nombre": "Inventario diario ambulancia básica PTT-511",
+ "formato": {
+  "codigo": "FO-DO-AS",
+  "version": "1",
+  "vigencia": "2022"
+ },
+ "maquina": {
+  "codigo": "M-10",
+  "placa": "PTT-511",
+  "tipo": "Ambulancia básica (TAB)"
+ },
+ "usa_vencimiento": true,
+ "semaforo": {
+  "rojo_dias": 180,
+  "amarillo_dias": 330
+ },
+ "secciones": [
+  {
+   "nombre": "Cabina",
+   "items": [
+    {
+     "nombre": "GUANTES DESECHABLES",
+     "cantidad": 10,
+     "vence": "2027-03",
+     "marca": "KRAMER",
+     "presentacion": "UNIDAD",
+     "invima": "2020DM-0021840",
+     "lote": "231009426NCZA",
+     "id": "cabina/guantes-desechables"
+    },
+    {
+     "nombre": "TAPABOCAS DESECHABLES",
+     "cantidad": 10,
+     "vence": "2026-01",
+     "marca": "VENUS",
+     "presentacion": "UNIDAD",
+     "lote": "54447",
+     "id": "cabina/tapabocas-desechables"
+    },
+    {
+     "nombre": "INMOVILIZADOR CERVICAL ADULTO",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cabina/inmovilizador-cervical-adulto"
+    },
+    {
+     "nombre": "INMOVILIZADOR CERVICAL PEDIATRICO",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cabina/inmovilizador-cervical-pediatrico"
+    },
+    {
+     "nombre": "LAMPARA DE MANO (LINTERNA) CON BATERIA",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cabina/lampara-de-mano-linterna-con-bateria"
+    },
+    {
+     "nombre": "LINTERNA PARA PUPILAS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cabina/linterna-para-pupilas"
+    },
+    {
+     "nombre": "OXIMETRO DE PULSO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cabina/oximetro-de-pulso"
+    },
+    {
+     "nombre": "HUELLERO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cabina/huellero"
+    },
+    {
+     "nombre": "CASCOS PARA TRIPULACIÓN",
+     "cantidad": 1,
+     "vence": null,
+     "id": "cabina/cascos-para-tripulacion"
+    }
+   ],
+   "id": "cabina"
+  },
+  {
+   "nombre": "Vagón 1",
+   "items": [
+    {
+     "nombre": "INMOVILIZADORES DE EXTREMIDADES ADULTO",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/inmovilizadores-de-extremidades-adulto"
+    },
+    {
+     "nombre": "INMOVILIZADORES DE EXTREMIDADES PEDIATRICO",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/inmovilizadores-de-extremidades-pediatrico"
+    },
+    {
+     "nombre": "RIÑONERA",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/rinonera"
+    },
+    {
+     "nombre": "PATO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/pato"
+    },
+    {
+     "nombre": "PISINGO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/pisingo"
+    },
+    {
+     "nombre": "SANABA DE RESORTE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/sanaba-de-resorte"
+    },
+    {
+     "nombre": "SANABA PARA CUBRIR EL PACIENTE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/sanaba-para-cubrir-el-paciente"
+    },
+    {
+     "nombre": "COBIJA PARA EL PACIENTE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-1/cobija-para-el-paciente"
+    }
+   ],
+   "id": "vagon-1"
+  },
+  {
+   "nombre": "Vagón 2",
+   "items": [
+    {
+     "nombre": "CAMILLA PRINCIPAL CON SISTEMA DE ANCLAJE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/camilla-principal-con-sistema-de-anclaje"
+    },
+    {
+     "nombre": "CAMILLA PARA INMOVILIZACIÓN FELL",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/camilla-para-inmovilizacion-fell"
+    },
+    {
+     "nombre": "INMOVILIZADOR CRANEAL ROJO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/inmovilizador-craneal-rojo"
+    },
+    {
+     "nombre": "BALA DE OXIGENO DE 6 M MAS REGULADOR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/bala-de-oxigeno-de-6-m-mas-regulador"
+    },
+    {
+     "nombre": "BALA DE OXIGENO DE 1 M MAS REGULADOR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/bala-de-oxigeno-de-1-m-mas-regulador"
+    },
+    {
+     "nombre": "FLUJOMETRO MAS MIPLE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/flujometro-mas-miple"
+    },
+    {
+     "nombre": "DESFIBRILADOR SEMI AUTOMATICO CON BATERIA Y UN PARCHE",
+     "cantidad": 1,
+     "vence": "2026-05",
+     "marca": "IPAD",
+     "presentacion": "UNIDAD",
+     "invima": "G1V31J00075",
+     "id": "vagon-2/desfibrilador-semi-automatico-con-bateria-y-un-p"
+    },
+    {
+     "nombre": "MONITOR DE SIGNOS VITALES CON CABLE DE PODER",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "MINDRAY",
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/monitor-de-signos-vitales-con-cable-de-poder"
+    },
+    {
+     "nombre": "CIRCUITO DE TENSIOMETRO ADULTO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/circuito-de-tensiometro-adulto"
+    },
+    {
+     "nombre": "CIRCUITO PULSOXIMETRO ADULTO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/circuito-pulsoximetro-adulto"
+    },
+    {
+     "nombre": "SUCCIONADOR + VASO+1 CABLE DE PODER, 1 REGULADOR DE AIRE",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "PULMO MED",
+     "presentacion": "UNIDAD",
+     "lote": "PHLEGM SUCT",
+     "id": "vagon-2/succionador-vaso-1-cable-de-poder-1-regulador-de"
+    },
+    {
+     "nombre": "RECIPIENTES DE RESIDUOS (ROJO-NEGRO - BLANCO)",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/recipientes-de-residuos-rojo-negro-blanco"
+    },
+    {
+     "nombre": "GUARDIAN",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/guardian"
+    },
+    {
+     "nombre": "FRASCO GEL ANTIBACTERIAL",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "FARBEN",
+     "presentacion": "UNIDAD",
+     "id": "vagon-2/frasco-gel-antibacterial"
+    }
+   ],
+   "id": "vagon-2"
+  },
+  {
+   "nombre": "Balde de desinfección",
+   "items": [
+    {
+     "nombre": "ATOMIZADOR GLUFAR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "balde-de-desinfeccion/atomizador-glufar"
+    },
+    {
+     "nombre": "ATOMIZADOR BONZYME",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "balde-de-desinfeccion/atomizador-bonzyme"
+    },
+    {
+     "nombre": "CEPILLO DE UÑAS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "balde-de-desinfeccion/cepillo-de-unas"
+    },
+    {
+     "nombre": "BOLSAS DESECHABLES (ROJO-NEGRO-BLANCO)",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "balde-de-desinfeccion/bolsas-desechables-rojo-negro-blanco"
+    },
+    {
+     "nombre": "CEPILLO DE LAVADO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "balde-de-desinfeccion/cepillo-de-lavado"
+    },
+    {
+     "nombre": "ESCOBA + PALO",
+     "cantidad": 1,
+     "vence": null,
+     "id": "balde-de-desinfeccion/escoba-palo"
+    },
+    {
+     "nombre": "TRAPERO + PALO",
+     "cantidad": 1,
+     "vence": null,
+     "id": "balde-de-desinfeccion/trapero-palo"
+    },
+    {
+     "nombre": "JABON ANTIBACTERIAL",
+     "cantidad": 1,
+     "vence": null,
+     "id": "balde-de-desinfeccion/jabon-antibacterial"
+    }
+   ],
+   "id": "balde-de-desinfeccion"
+  },
+  {
+   "nombre": "Bodega vagón",
+   "items": [
+    {
+     "nombre": "TABLA ESPINAL CORTA",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "bodega-vagon/tabla-espinal-corta"
+    },
+    {
+     "nombre": "CHALECO DE EXTRACCION VEHICULAR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "bodega-vagon/chaleco-de-extraccion-vehicular"
+    },
+    {
+     "nombre": "ATRIL PORTASUEROS DE DOS GANCHOS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "bodega-vagon/atril-portasueros-de-dos-ganchos"
+    },
+    {
+     "nombre": "SILLA DE RUEDAS PORTATIL, LIVIANA Y PLEGABLE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "bodega-vagon/silla-de-ruedas-portatil-liviana-y-plegable"
+    }
+   ],
+   "id": "bodega-vagon"
+  },
+  {
+   "nombre": "Vagón 3",
+   "items": [
+    {
+     "nombre": "CHALECO REFLECTIVOS PARA LA TRIPULACION",
+     "cantidad": 3,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-3/chaleco-reflectivos-para-la-tripulacion"
+    },
+    {
+     "nombre": "PAÑALES DESECHABLES TALLA L",
+     "cantidad": 1,
+     "vence": "2026-07",
+     "marca": "TENA",
+     "presentacion": "UNIDAD",
+     "id": "vagon-3/panales-desechables-talla-l"
+    },
+    {
+     "nombre": "INMOVILIZADOR DE TORAX ADULTO",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "KAMEX",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0015457",
+     "lote": "37368080218",
+     "id": "vagon-3/inmovilizador-de-torax-adulto"
+    },
+    {
+     "nombre": "TOALLAS DE PAPEL",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vagon-3/toallas-de-papel"
+    }
+   ],
+   "id": "vagon-3"
+  },
+  {
+   "nombre": "Accesorios",
+   "items": [
+    {
+     "nombre": "TENSIOMETRO ADULTO",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "ALRK2",
+     "presentacion": "UNIDAD",
+     "invima": "988655",
+     "id": "accesorios/tensiometro-adulto"
+    },
+    {
+     "nombre": "TENSIOMETRO PEDIATRICO",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "ALRK2",
+     "presentacion": "UNIDAD",
+     "invima": "723006",
+     "id": "accesorios/tensiometro-pediatrico"
+    },
+    {
+     "nombre": "FONENDOSCOPIO ADULTO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios/fonendoscopio-adulto"
+    },
+    {
+     "nombre": "FONENDOSCOPIO PEDIATRICO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios/fonendoscopio-pediatrico"
+    },
+    {
+     "nombre": "GLUCOMETRO + TIRILLAS + LANCETAS",
+     "cantidad": 1,
+     "vence": null,
+     "id": "accesorios/glucometro-tirillas-lancetas"
+    },
+    {
+     "nombre": "CIRCUITO EKG ADULTO PARA EL MONITOR",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "MINDRAY",
+     "presentacion": "UNIDAD",
+     "lote": "E6251B",
+     "id": "accesorios/circuito-ekg-adulto-para-el-monitor"
+    },
+    {
+     "nombre": "PINZA MAGUIL",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios/pinza-maguil"
+    },
+    {
+     "nombre": "PERILLA DE SUCCION",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios/perilla-de-succion"
+    },
+    {
+     "nombre": "CORTA ANILLOS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios/corta-anillos"
+    },
+    {
+     "nombre": "CLAMPS UMBILICAL",
+     "cantidad": 2,
+     "vence": "2026-06",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2014DM-0011883",
+     "lote": "10650623",
+     "id": "accesorios/clamps-umbilical"
+    }
+   ],
+   "id": "accesorios"
+  },
+  {
+   "nombre": "Kit de derrames",
+   "items": [
+    {
+     "nombre": "TAPABOCAS QUIRURGICO PAQUETE X10",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "YS",
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/tapabocas-quirurgico-paquete-x10"
+    },
+    {
+     "nombre": "CINTA DE ACORDONAMIENTO/ AISLAMIENTO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/cinta-de-acordonamiento-aislamiento"
+    },
+    {
+     "nombre": "GORRO DESECHABLE",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/gorro-desechable"
+    },
+    {
+     "nombre": "GUANTES ROJOS DE CAUCHO CALIBRE 35",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/guantes-rojos-de-caucho-calibre-35"
+    },
+    {
+     "nombre": "BENZIRAL 60ML",
+     "cantidad": 1,
+     "vence": "2027-03",
+     "marca": "EUFAR",
+     "presentacion": "UNIDAD",
+     "invima": "2020022534",
+     "lote": "231110",
+     "id": "kit-de-derrames/benziral-60ml"
+    },
+    {
+     "nombre": "TAPABOCAS DE TELA COLOR NEGRO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/tapabocas-de-tela-color-negro"
+    },
+    {
+     "nombre": "GUANTES DE LATEX ESTERILES #7.0",
+     "cantidad": 1,
+     "vence": "2027-07",
+     "marca": "ALFASAFE",
+     "presentacion": "UNIDAD",
+     "invima": "2015DM-0012707",
+     "lote": "SC02072022",
+     "id": "kit-de-derrames/guantes-de-latex-esteriles-7-0"
+    },
+    {
+     "nombre": "BOLSA ROJA PARA RESIDUOS DESECHABLES",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/bolsa-roja-para-residuos-desechables"
+    },
+    {
+     "nombre": "ESCOBILLA",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/escobilla"
+    },
+    {
+     "nombre": "RECOGEDOR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/recogedor"
+    },
+    {
+     "nombre": "PAÑO ABSORBENTE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-derrames/pano-absorbente"
+    },
+    {
+     "nombre": "SOLIDIFICADOR DE LIQUIDOS 35GR",
+     "cantidad": 1,
+     "vence": "2025-08",
+     "marca": "WEST",
+     "presentacion": "UNIDAD",
+     "lote": "230094136",
+     "id": "kit-de-derrames/solidificador-de-liquidos-35gr"
+    }
+   ],
+   "id": "kit-de-derrames"
+  },
+  {
+   "nombre": "Kit COVID",
+   "items": [
+    {
+     "nombre": "MONOGAFAS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-covid/monogafas"
+    },
+    {
+     "nombre": "BATA DESECHABLE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-covid/bata-desechable"
+    },
+    {
+     "nombre": "POLAINAS DESECHABLES PAR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-covid/polainas-desechables-par"
+    },
+    {
+     "nombre": "GORRO DESECHABLE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-covid/gorro-desechable"
+    },
+    {
+     "nombre": "GUANTES DESECHABLES PAR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-covid/guantes-desechables-par"
+    },
+    {
+     "nombre": "TAPABOCAS N-95",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "INSAFE",
+     "presentacion": "UNIDAD",
+     "invima": "37917",
+     "lote": "1020",
+     "id": "kit-covid/tapabocas-n-95"
+    }
+   ],
+   "id": "kit-covid"
+  },
+  {
+   "nombre": "Kit de agentes químicos",
+   "items": [
+    {
+     "nombre": "BATA DESECHABLE MANGA LARGA",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/bata-desechable-manga-larga"
+    },
+    {
+     "nombre": "GORRO DESECHABLE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/gorro-desechable"
+    },
+    {
+     "nombre": "MONOGAFAS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/monogafas"
+    },
+    {
+     "nombre": "TAPABOCAS QUIRURGICO MAS N-95",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/tapabocas-quirurgico-mas-n-95"
+    },
+    {
+     "nombre": "GUANTES DE NITRILO (PAR)",
+     "cantidad": 1,
+     "vence": "2026-05",
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/guantes-de-nitrilo-par"
+    },
+    {
+     "nombre": "TOALLAS DE PAPEL PARA MANOS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/toallas-de-papel-para-manos"
+    },
+    {
+     "nombre": "TIJERAS DE MATERIAL CORTATODO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/tijeras-de-material-cortatodo"
+    },
+    {
+     "nombre": "SOBRE DE PAPEL",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/sobre-de-papel"
+    },
+    {
+     "nombre": "TIJERAS PUNTA ROMA COLOR AZUL",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "CARABATOS",
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/tijeras-punta-roma-color-azul"
+    },
+    {
+     "nombre": "CUCHILLAS PARA BISTURI",
+     "cantidad": 4,
+     "vence": "2028-02",
+     "marca": "PARAMOUNT",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016577",
+     "lote": "GA0951",
+     "id": "kit-de-agentes-quimicos/cuchillas-para-bisturi"
+    },
+    {
+     "nombre": "PAPEL KRAFT",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/papel-kraft"
+    },
+    {
+     "nombre": "BOLSA PLASTICA TRANSPARENTE GRANDE Y PEQUEÑA",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/bolsa-plastica-transparente-grande-y-pequena"
+    },
+    {
+     "nombre": "BOLSA PLASTICA NEGRA",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/bolsa-plastica-negra"
+    },
+    {
+     "nombre": "ROTULOS AUTOADHESIVOS X64",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "ROTULAR",
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/rotulos-autoadhesivos-x64"
+    },
+    {
+     "nombre": "MARCADOR NEGRO PUNTA FINA",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "SHARPIE",
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/marcador-negro-punta-fina"
+    },
+    {
+     "nombre": "MARCADOR NEGRO PUNTA GRUESA",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "SHARPIE",
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/marcador-negro-punta-gruesa"
+    },
+    {
+     "nombre": "PINZA DEPILADOR",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "kit-de-agentes-quimicos/pinza-depilador"
+    }
+   ],
+   "id": "kit-de-agentes-quimicos"
+  },
+  {
+   "nombre": "Circulatorio",
+   "items": [
+    {
+     "nombre": "SOLUCION SALINA NORMAL 0,9% POR 500CC",
+     "cantidad": 1,
+     "vence": "2026-04",
+     "marca": "BAXTER",
+     "presentacion": "BOLSA",
+     "invima": "2020M-001117",
+     "riesgo": "R-4",
+     "lote": "SB24DM3",
+     "id": "circulatorio/solucion-salina-normal-0-9-por-500cc"
+    },
+    {
+     "nombre": "HARTMAN O LACTATO DE RINGER POR 500CC",
+     "cantidad": 2,
+     "vence": "2025-10",
+     "marca": "BAXTER",
+     "presentacion": "BOLSA",
+     "invima": "2020M-002282",
+     "riesgo": "R-4",
+     "lote": "SB23JF6",
+     "id": "circulatorio/hartman-o-lactato-de-ringer-por-500cc"
+    },
+    {
+     "nombre": "DEXTROSA EN AGUA DESTILADA AL 5% POR 500CC",
+     "cantidad": 1,
+     "vence": "2025-09",
+     "marca": "BAXTER",
+     "presentacion": "BOLSA",
+     "invima": "2020M-000887",
+     "riesgo": "R-4",
+     "lote": "SB23IN3",
+     "id": "circulatorio/dextrosa-en-agua-destilada-al-5-por-500cc"
+    },
+    {
+     "nombre": "DEXTROSA EN AGUA DESTILADA AL 10% POR 500CC",
+     "cantidad": 1,
+     "vence": "2025-09",
+     "marca": "BAXTER",
+     "presentacion": "BOLSA",
+     "invima": "2019M-000785",
+     "riesgo": "R-4",
+     "lote": "SB23IJ3",
+     "id": "circulatorio/dextrosa-en-agua-destilada-al-10-por-500cc"
+    },
+    {
+     "nombre": "EQUIPO DE MACROGOTEO",
+     "cantidad": 1,
+     "vence": "2026-01",
+     "marca": "PRECISION CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2015DM-0013688",
+     "lote": "20210106",
+     "id": "circulatorio/equipo-de-macrogoteo"
+    },
+    {
+     "nombre": "EQUIPO DE MICROGOTEO",
+     "cantidad": 2,
+     "vence": "2025-12",
+     "marca": "M&H CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0020421",
+     "lote": "PO10494",
+     "id": "circulatorio/equipo-de-microgoteo"
+    },
+    {
+     "nombre": "CATETER VENOSO #16 GRIS",
+     "cantidad": 2,
+     "vence": "2027-03",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "21K11G8271",
+     "id": "circulatorio/cateter-venoso-16-gris"
+    },
+    {
+     "nombre": "CATETER VENOSO #18 VERDE",
+     "cantidad": 2,
+     "vence": "2026-09",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "22F14G8912",
+     "id": "circulatorio/cateter-venoso-18-verde"
+    },
+    {
+     "nombre": "CATETER VENOSO #20 ROSADO",
+     "cantidad": 1,
+     "vence": "2025-11",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "20M20G8271",
+     "id": "circulatorio/cateter-venoso-20-rosado"
+    },
+    {
+     "nombre": "CATETER VENOSO #20 ROSADO",
+     "cantidad": 1,
+     "vence": "2025-12",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "20M05G8391",
+     "id": "circulatorio/cateter-venoso-20-rosado-2"
+    },
+    {
+     "nombre": "CATETER VENOSO #22 AZUL",
+     "cantidad": 1,
+     "vence": "2025-12",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "22C21G8392",
+     "id": "circulatorio/cateter-venoso-22-azul"
+    },
+    {
+     "nombre": "CATETER VENOSO #22 AZUL",
+     "cantidad": 1,
+     "vence": "2027-03",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "21A08G8301",
+     "id": "circulatorio/cateter-venoso-22-azul-2"
+    },
+    {
+     "nombre": "CATETER VENOSO #24 AMARILLO",
+     "cantidad": 1,
+     "vence": "2026-01",
+     "marca": "INTROCAN",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000215",
+     "riesgo": "R-2",
+     "lote": "22G13G8315",
+     "id": "circulatorio/cateter-venoso-24-amarillo"
+    },
+    {
+     "nombre": "PERICRANEALES #20 AMARILLO",
+     "cantidad": 2,
+     "vence": "2027-07",
+     "marca": "NUBENCO",
+     "presentacion": "UNIDAD",
+     "invima": "2020DM-0021368",
+     "lote": "AR13121",
+     "id": "circulatorio/pericraneales-20-amarillo"
+    },
+    {
+     "nombre": "PERICRANEALES #22 NEGRO",
+     "cantidad": 1,
+     "vence": "2027-02",
+     "marca": "NUBENCO",
+     "presentacion": "UNIDAD",
+     "invima": "2020DM-0021368",
+     "lote": "AR13245",
+     "id": "circulatorio/pericraneales-22-negro"
+    },
+    {
+     "nombre": "PERICRANEALES #24 MORADO",
+     "cantidad": 1,
+     "vence": "2027-11",
+     "marca": "NUBENCO",
+     "presentacion": "UNIDAD",
+     "invima": "2020DM0021368",
+     "riesgo": "R-1",
+     "lote": "AR13196",
+     "id": "circulatorio/pericraneales-24-morado"
+    },
+    {
+     "nombre": "AGUJA HIPODERMICA #21 VERDE",
+     "cantidad": 1,
+     "vence": "2026-07",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2013DM-0010773",
+     "lote": "DE20210410",
+     "id": "circulatorio/aguja-hipodermica-21-verde"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 1CC",
+     "cantidad": 3,
+     "vence": "2025-11",
+     "marca": "ALFASAFE",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0001797",
+     "riesgo": "R-1",
+     "lote": "1182A1",
+     "id": "circulatorio/jeringa-desechable-1cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 2CC",
+     "cantidad": 3,
+     "vence": "2025-12",
+     "marca": "MEDISPO",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0020742",
+     "lote": "210122023",
+     "id": "circulatorio/jeringa-desechable-2cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 3CC",
+     "cantidad": 3,
+     "vence": "2028-12",
+     "marca": "PRECISION CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2023DM-0001569",
+     "riesgo": "R-2",
+     "lote": "20230925",
+     "id": "circulatorio/jeringa-desechable-3cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 5CC",
+     "cantidad": 3,
+     "vence": "2028-09",
+     "marca": "PRECISION CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2023DM0001569",
+     "riesgo": "R-2",
+     "lote": "20230603",
+     "id": "circulatorio/jeringa-desechable-5cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 10CC",
+     "cantidad": 3,
+     "vence": "2028-06",
+     "marca": "INJECT",
+     "presentacion": "UNIDAD",
+     "invima": "2022DM-0025689",
+     "lote": "220905",
+     "id": "circulatorio/jeringa-desechable-10cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 20CC",
+     "cantidad": 3,
+     "vence": "2027-09",
+     "marca": "ALFASAFE",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0001797",
+     "riesgo": "R-1",
+     "lote": "1163H20",
+     "id": "circulatorio/jeringa-desechable-20cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 50CC",
+     "cantidad": 1,
+     "vence": "2026-08",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2021DM-0023112",
+     "lote": "EY20210810",
+     "id": "circulatorio/jeringa-desechable-50cc"
+    },
+    {
+     "nombre": "JERINGA DESECHABLE 60CC",
+     "cantidad": 1,
+     "vence": "2026-08",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2021DM-0023112",
+     "lote": "EY20210810",
+     "id": "circulatorio/jeringa-desechable-60cc"
+    },
+    {
+     "nombre": "CANULA DE GUEDEL #1",
+     "cantidad": 1,
+     "vence": "2026-08",
+     "marca": "GOLDEN CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2011DM-0008169",
+     "lote": "10950622",
+     "id": "circulatorio/canula-de-guedel-1"
+    },
+    {
+     "nombre": "CANULA DE GUEDEL #2",
+     "cantidad": 1,
+     "vence": "2025-06",
+     "marca": "GOLDEN CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2011DM-0008169",
+     "riesgo": "R-1",
+     "lote": "10201222",
+     "id": "circulatorio/canula-de-guedel-2"
+    },
+    {
+     "nombre": "CANULA DE GUEDEL #4",
+     "cantidad": 1,
+     "vence": "2027-12",
+     "marca": "GOLDEN CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2011DM-0008169",
+     "riesgo": "R-1",
+     "lote": "10130223",
+     "id": "circulatorio/canula-de-guedel-4"
+    },
+    {
+     "nombre": "CANULA DE GUEDEL #5",
+     "cantidad": 1,
+     "vence": "2026-02",
+     "marca": "GOLDEN CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2011DM-0008169",
+     "riesgo": "R-1",
+     "lote": "10091022",
+     "id": "circulatorio/canula-de-guedel-5"
+    },
+    {
+     "nombre": "MASCARA LARINGEA SUPRAGLOTICA #3",
+     "cantidad": 1,
+     "vence": "2025-10",
+     "marca": "INTERSURGICAL",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0018612",
+     "lote": "32216644",
+     "id": "circulatorio/mascara-laringea-supraglotica-3"
+    },
+    {
+     "nombre": "MASCARA LARINGEA SUPRAGLOTICA #4",
+     "cantidad": 1,
+     "vence": "2027-09",
+     "marca": "INTERSURGICAL",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0018612",
+     "lote": "32214949",
+     "id": "circulatorio/mascara-laringea-supraglotica-4"
+    },
+    {
+     "nombre": "MASCARA LARINGEA SUPRAGLOTICA #5",
+     "cantidad": 1,
+     "vence": "2027-09",
+     "marca": "INTERSURGICAL",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0018612",
+     "lote": "32210309",
+     "id": "circulatorio/mascara-laringea-supraglotica-5"
+    },
+    {
+     "nombre": "BURETA DE 150 ML",
+     "cantidad": 1,
+     "vence": "2027-06",
+     "marca": "ALFASAFE",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0019177",
+     "lote": "1SH1021",
+     "id": "circulatorio/bureta-de-150-ml"
+    }
+   ],
+   "id": "circulatorio"
+  },
+  {
+   "nombre": "Respiratorio adulto",
+   "items": [
+    {
+     "nombre": "VASO HUMIDIFICADOR SIMPLE",
+     "cantidad": 2,
+     "vence": "2028-03",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0000413",
+     "riesgo": "R-1",
+     "lote": "10230323",
+     "id": "respiratorio-adulto/vaso-humidificador-simple"
+    },
+    {
+     "nombre": "VASO HUMIDIFICADOR VENTURY",
+     "cantidad": 2,
+     "vence": "2025-12",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "20216DM0000409",
+     "riesgo": "R-1",
+     "lote": "201220",
+     "id": "respiratorio-adulto/vaso-humidificador-ventury"
+    },
+    {
+     "nombre": "BVM ADULTO",
+     "cantidad": 1,
+     "vence": "2026-08",
+     "marca": "AMBU",
+     "presentacion": "UNIDAD",
+     "invima": "2023DM-0010036",
+     "riesgo": "R-1",
+     "lote": "23000493",
+     "id": "respiratorio-adulto/bvm-adulto"
+    },
+    {
+     "nombre": "MASCARA VENTURY ADULTO",
+     "cantidad": 1,
+     "vence": "2027-07",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0000410",
+     "riesgo": "R-1",
+     "lote": "10090722",
+     "id": "respiratorio-adulto/mascara-ventury-adulto"
+    },
+    {
+     "nombre": "CANULA NASAL PARA OXIGENO ADULTO",
+     "cantidad": 2,
+     "vence": "2028-04",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000161",
+     "riesgo": "R-1",
+     "lote": "10270423",
+     "id": "respiratorio-adulto/canula-nasal-para-oxigeno-adulto"
+    },
+    {
+     "nombre": "CANULA NASAL PARA OXIGENO ADULTO",
+     "cantidad": 1,
+     "vence": "2028-08",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000161",
+     "riesgo": "R-1",
+     "lote": "10300823",
+     "id": "respiratorio-adulto/canula-nasal-para-oxigeno-adulto-2"
+    },
+    {
+     "nombre": "MASCARA OXIGENO SIMPLE ADULTO",
+     "cantidad": 3,
+     "vence": "2027-09",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2014DM-0012165",
+     "lote": "SW20220930",
+     "id": "respiratorio-adulto/mascara-oxigeno-simple-adulto"
+    },
+    {
+     "nombre": "MASCARA OXIGENO SIMPLE ADULTO",
+     "cantidad": 2,
+     "vence": "2027-12",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0000410",
+     "riesgo": "R-1",
+     "lote": "10111222",
+     "id": "respiratorio-adulto/mascara-oxigeno-simple-adulto-2"
+    },
+    {
+     "nombre": "MASCARA OXIGENO DE NO REHINHALACION CON RESERVORIO ADULTO",
+     "cantidad": 4,
+     "vence": "2026-12",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2027DM0000410",
+     "riesgo": "R-1",
+     "lote": "10141221",
+     "id": "respiratorio-adulto/mascara-oxigeno-de-no-rehinhalacion-con-reservor"
+    },
+    {
+     "nombre": "MASCARA MICRONEBULIZADORA ADULTO",
+     "cantidad": 1,
+     "vence": "2027-08",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2020DM0021051",
+     "lote": "20220820",
+     "id": "respiratorio-adulto/mascara-micronebulizadora-adulto"
+    },
+    {
+     "nombre": "EXTENSION PARA OXIGENO",
+     "cantidad": 1,
+     "vence": "2026-09",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000409",
+     "riesgo": "R-1",
+     "lote": "10150921",
+     "id": "respiratorio-adulto/extension-para-oxigeno"
+    }
+   ],
+   "id": "respiratorio-adulto"
+  },
+  {
+   "nombre": "Quirúrgico",
+   "items": [
+    {
+     "nombre": "SONDA NASOGASTRICA # 8",
+     "cantidad": 1,
+     "vence": "2027-11",
+     "marca": "MEDEX",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0001686",
+     "riesgo": "R-3",
+     "lote": "22S4400",
+     "id": "quirurgico/sonda-nasogastrica-8"
+    },
+    {
+     "nombre": "SONDA NASOGASTRICA # 10",
+     "cantidad": 1,
+     "vence": "2027-10",
+     "marca": "MEDEX",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0001686",
+     "riesgo": "R-3",
+     "lote": "22S4000",
+     "id": "quirurgico/sonda-nasogastrica-10"
+    },
+    {
+     "nombre": "SONDA NASOGASTRICA # 12",
+     "cantidad": 1,
+     "vence": "2027-11",
+     "marca": "MEDEX",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0001686",
+     "riesgo": "R-3",
+     "lote": "22S4400",
+     "id": "quirurgico/sonda-nasogastrica-12"
+    },
+    {
+     "nombre": "SONDA NASOGASTRICA # 14",
+     "cantidad": 1,
+     "vence": "2027-09",
+     "marca": "MEDEX",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0001686",
+     "riesgo": "R-3",
+     "lote": "22S3500",
+     "id": "quirurgico/sonda-nasogastrica-14"
+    },
+    {
+     "nombre": "SONDA NASOGASTRICA # 16",
+     "cantidad": 1,
+     "vence": "2028-01",
+     "marca": "MEDEX",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0001686",
+     "riesgo": "R-3",
+     "lote": "23S0100",
+     "id": "quirurgico/sonda-nasogastrica-16"
+    },
+    {
+     "nombre": "SONDA NELATON #6",
+     "cantidad": 1,
+     "vence": "2028-01",
+     "marca": "SHERLEG",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000107",
+     "riesgo": "R-2",
+     "lote": "09116909-22",
+     "id": "quirurgico/sonda-nelaton-6"
+    },
+    {
+     "nombre": "SONDA NELATON #8",
+     "cantidad": 1,
+     "vence": "2026-07",
+     "marca": "SHERLEG",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000107",
+     "riesgo": "R-2",
+     "lote": "10117008-22",
+     "id": "quirurgico/sonda-nelaton-8"
+    },
+    {
+     "nombre": "SONDA NELATON #10",
+     "cantidad": 1,
+     "vence": "2026-10",
+     "marca": "SHERLEG",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000107",
+     "riesgo": "R-2",
+     "lote": "06117111-22",
+     "id": "quirurgico/sonda-nelaton-10"
+    },
+    {
+     "nombre": "SONDA NELATON #12",
+     "cantidad": 1,
+     "vence": "2026-06",
+     "marca": "SHERLEG",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000107",
+     "riesgo": "R-2",
+     "lote": "15117207-22",
+     "id": "quirurgico/sonda-nelaton-12"
+    },
+    {
+     "nombre": "SONDA NELATON #14",
+     "cantidad": 1,
+     "vence": "2026-07",
+     "marca": "SHERLEG",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000107",
+     "riesgo": "R-2",
+     "lote": "26117308-22",
+     "id": "quirurgico/sonda-nelaton-14"
+    },
+    {
+     "nombre": "SONDA NELATON #16",
+     "cantidad": 1,
+     "vence": "2026-09",
+     "marca": "SHERLEG",
+     "presentacion": "UNIDAD",
+     "invima": "2018DM-0017944",
+     "lote": "KA2021920",
+     "id": "quirurgico/sonda-nelaton-16"
+    },
+    {
+     "nombre": "SONDA FOLEY # 18",
+     "cantidad": 1,
+     "vence": "2027-11",
+     "marca": "SUNMED",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0019994",
+     "lote": "2211012451",
+     "id": "quirurgico/sonda-foley-18"
+    }
+   ],
+   "id": "quirurgico"
+  },
+  {
+   "nombre": "Pediátrico",
+   "items": [
+    {
+     "nombre": "BVM PEDIATRICO",
+     "cantidad": 1,
+     "vence": "2026-04",
+     "marca": "GOLDEN CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2023DM-0010036",
+     "riesgo": "R-1",
+     "lote": "22003223",
+     "id": "pediatrico/bvm-pediatrico"
+    },
+    {
+     "nombre": "MASCARA OXIGENO SIMPLE PEDIATRICO",
+     "cantidad": 3,
+     "vence": "2025-07",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2014DM-0012165",
+     "lote": "200701",
+     "id": "pediatrico/mascara-oxigeno-simple-pediatrico"
+    },
+    {
+     "nombre": "CANULA NASAL PARA OXIGENO PEDIATRICO",
+     "cantidad": 2,
+     "vence": "2026-04",
+     "marca": "LIFE CARE",
+     "presentacion": "UNIDAD",
+     "invima": "2014DM-0012166",
+     "lote": "TN20210420",
+     "id": "pediatrico/canula-nasal-para-oxigeno-pediatrico"
+    },
+    {
+     "nombre": "MASCARA VENTURY PEDIATRICO",
+     "cantidad": 1,
+     "vence": "2025-03",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0000410",
+     "riesgo": "R-1",
+     "lote": "10390923",
+     "id": "pediatrico/mascara-ventury-pediatrico"
+    },
+    {
+     "nombre": "MASCARA CON RESERVORIO PEDIATRICO",
+     "cantidad": 1,
+     "vence": "2028-07",
+     "id": "pediatrico/mascara-con-reservorio-pediatrico"
+    },
+    {
+     "nombre": "MASCARA MICRONEBULIZADORA PEDIATRICA",
+     "cantidad": 2,
+     "vence": "2028-01",
+     "marca": "BIOLIFE",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000409",
+     "riesgo": "R-1",
+     "lote": "10230123",
+     "id": "pediatrico/mascara-micronebulizadora-pediatrica"
+    }
+   ],
+   "id": "pediatrico"
+  },
+  {
+   "nombre": "Cajón accesorios",
+   "items": [
+    {
+     "nombre": "ATOMIZADOR SOLUCIÓN SALINA",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cajon-accesorios/atomizador-solucion-salina"
+    },
+    {
+     "nombre": "ATOMIZADOR CON ALCOHOL",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cajon-accesorios/atomizador-con-alcohol"
+    },
+    {
+     "nombre": "TIJERAS DE MATERIAL CORTATODO NEGRA",
+     "cantidad": 1,
+     "vence": null,
+     "id": "cajon-accesorios/tijeras-de-material-cortatodo-negra"
+    },
+    {
+     "nombre": "CINTA ESPARADRAPO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cajon-accesorios/cinta-esparadrapo"
+    },
+    {
+     "nombre": "CINTA MICROPORE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cajon-accesorios/cinta-micropore"
+    },
+    {
+     "nombre": "MASCARA RCP SIN CONEXIÓN A OXIGENO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "cajon-accesorios/mascara-rcp-sin-conexion-a-oxigeno"
+    },
+    {
+     "nombre": "GASA ESTERILES 10X10",
+     "cantidad": 2,
+     "vence": "2028-10",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2023DM-0010024",
+     "riesgo": "R-1",
+     "lote": "HD202310",
+     "id": "cajon-accesorios/gasa-esteriles-10x10"
+    },
+    {
+     "nombre": "GASA ESTERILES 3X3",
+     "cantidad": 2,
+     "vence": "2026-08",
+     "marca": "UNION MEDICAL",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016949",
+     "lote": "02013ZD33",
+     "id": "cajon-accesorios/gasa-esteriles-3x3"
+    },
+    {
+     "nombre": "GASA ESTERILES 7,5*7,5",
+     "cantidad": 3,
+     "vence": "2027-04",
+     "marca": "CUREBAND",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0004830",
+     "riesgo": "R-1",
+     "lote": "YH20220420",
+     "id": "cajon-accesorios/gasa-esteriles-7-5-7-5"
+    },
+    {
+     "nombre": "APOSITO 20X40",
+     "cantidad": 1,
+     "vence": "2025-07",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000315",
+     "riesgo": "R-2",
+     "lote": "AP0721",
+     "id": "cajon-accesorios/aposito-20x40"
+    }
+   ],
+   "id": "cajon-accesorios"
+  },
+  {
+   "nombre": "Accesorios 2",
+   "items": [
+    {
+     "nombre": "GAFAS DE BIOPROTECCION",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/gafas-de-bioproteccion"
+    },
+    {
+     "nombre": "TORNIQUETE DE ACCESO VENOSO",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "KRAMER",
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/torniquete-de-acceso-venoso"
+    },
+    {
+     "nombre": "TORNIQUETE CONTROL DE HEMORRAGIAS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/torniquete-control-de-hemorragias"
+    },
+    {
+     "nombre": "BAJALENGUAS POR 17 UNIDADES",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "KENNEDY",
+     "presentacion": "UNIDAD",
+     "lote": "20082022",
+     "id": "accesorios-2/bajalenguas-por-17-unidades"
+    },
+    {
+     "nombre": "MIPLE DE OXIGENO",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/miple-de-oxigeno"
+    },
+    {
+     "nombre": "MANTA TERMICA",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/manta-termica"
+    },
+    {
+     "nombre": "TERMOMETRO DIGITAL VERDE",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/termometro-digital-verde"
+    },
+    {
+     "nombre": "YODADA AL 7%",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "ALFAMEDIC",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-00016064",
+     "id": "accesorios-2/yodada-al-7"
+    },
+    {
+     "nombre": "RESIPIENTE METALICO PARA TORUNDAS",
+     "cantidad": 1,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/resipiente-metalico-para-torundas"
+    },
+    {
+     "nombre": "APOSITOS DE GASA Y ALGODÓN",
+     "cantidad": 15,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "accesorios-2/apositos-de-gasa-y-algodon"
+    }
+   ],
+   "id": "accesorios-2"
+  },
+  {
+   "nombre": "Vendas",
+   "items": [
+    {
+     "nombre": "VENDAS DE ALGODÓN LAMINADO 3X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2027-10",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0020064",
+     "lote": "VA1022",
+     "id": "vendas/vendas-de-algodon-laminado-3x5-yardas"
+    },
+    {
+     "nombre": "VENDAS DE ALGODÓN LAMINADO 4X5 YARDAS",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "V-4154",
+     "lote": "VA0219",
+     "id": "vendas/vendas-de-algodon-laminado-4x5-yardas"
+    },
+    {
+     "nombre": "VENDAS DE ALGODÓN LAMINADO 5X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2026-08",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2022DM-0008875",
+     "riesgo": "R-1",
+     "lote": "7002509-22",
+     "id": "vendas/vendas-de-algodon-laminado-5x5-yardas"
+    },
+    {
+     "nombre": "VENDAS DE ALGODÓN LAMINADO 6X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2028-01",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2019DM-0020064",
+     "lote": "VA0123",
+     "id": "vendas/vendas-de-algodon-laminado-6x5-yardas"
+    },
+    {
+     "nombre": "VENDA ELASTICA 2X5 YARDAS",
+     "cantidad": 2,
+     "vence": "2028-10",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016044",
+     "lote": "VE1023",
+     "id": "vendas/venda-elastica-2x5-yardas"
+    },
+    {
+     "nombre": "VENDA ELASTICA 3X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2028-09",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0-016044",
+     "lote": "VE0923",
+     "id": "vendas/venda-elastica-3x5-yardas"
+    },
+    {
+     "nombre": "VENDA ELASTICA 4X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2027-03",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016044",
+     "lote": "VE0621",
+     "id": "vendas/venda-elastica-4x5-yardas"
+    },
+    {
+     "nombre": "VENDA ELASTICA 5X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2026-03",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016044",
+     "id": "vendas/venda-elastica-5x5-yardas"
+    },
+    {
+     "nombre": "VENDA ELASTICA 6X5 YARDAS",
+     "cantidad": 1,
+     "vence": "2027-07",
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016044",
+     "lote": "VE0722",
+     "id": "vendas/venda-elastica-6x5-yardas"
+    },
+    {
+     "nombre": "VENDA FIJA 4X4 YARDAS",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "VENDATEX",
+     "presentacion": "UNIDAD",
+     "invima": "2011DM-0007260",
+     "id": "vendas/venda-fija-4x4-yardas"
+    },
+    {
+     "nombre": "VENDA FIJA 5X4 YARDAS",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "VENDATEX",
+     "presentacion": "UNIDAD",
+     "invima": "2011DM-0007260",
+     "lote": "915",
+     "id": "vendas/venda-fija-5x4-yardas"
+    },
+    {
+     "nombre": "VENDA DE TELA 6X5",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "MEDICAL SUPPLIES",
+     "presentacion": "UNIDAD",
+     "invima": "2016DM-0000315",
+     "riesgo": "R-2",
+     "lote": "VT0120",
+     "id": "vendas/venda-de-tela-6x5"
+    },
+    {
+     "nombre": "VENDA GASA 3X5 YARDAS",
+     "cantidad": 1,
+     "vence": null,
+     "marca": "VENDATEX",
+     "presentacion": "UNIDAD",
+     "invima": "2017DM-0016015",
+     "lote": "318",
+     "id": "vendas/venda-gasa-3x5-yardas"
+    },
+    {
+     "nombre": "VENDA TRIANGULARES",
+     "cantidad": 2,
+     "vence": null,
+     "presentacion": "UNIDAD",
+     "id": "vendas/venda-triangulares"
+    }
+   ],
+   "id": "vendas"
+  }
+ ]
+}

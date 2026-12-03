@@ -1,0 +1,225 @@
+{
+  "id": "aph",
+  "version": 1,
+  "nombre": "Registro de servicio en ambulancia - Atención Pre Hospitalaria",
+  "institucion": {
+    "nombre": "BENEMÉRITO CUERPO DE BOMBEROS VOLUNTARIOS DE PITALITO",
+    "ley": "BOMBEROS DE COLOMBIA (LEY 1575 AGOSTO 21 DE 2012)",
+    "personeria": "Personería Jurídica No. 28 Septiembre de 1969  Nit.: 891.102.076-0"
+  },
+  "fases": [
+    { "id": 1, "titulo": "En el hospital", "ayuda": "Lo que hay que tomar antes de irse: paciente, signos, autorización y quién recibe." },
+    { "id": 2, "titulo": "En la estación", "ayuda": "Se completa con calma: escena, examen, procedimientos, consumo, encuesta y firmas." }
+  ],
+  "listas": {
+    "vias": ["VO", "IV", "IM", "SC", "SL", "Inhalada", "Tópica", "Rectal", "Otra"],
+    "calificacion": ["Muy buena", "Buena", "Regular", "Mala", "Muy mala"]
+  },
+  "textos": {
+    "autorizacion_hoja1": "AUTORIZO AL BENEMÉRITO CUERPO DE BOMBEROS VOLUNTARIOS DE PITALITO PARA REALIZAR LA ATENCIÓN Y/O TRASLADO DEL PACIENTE CON CONOCIMIENTO DE LOS RIESGOS QUE ESTO IMPLICA Y RENUNCIO A REPERCUTIR LEGALMENTE CONTRA LA INSTITUCIÓN LO MISMO CONTRA SU PERSONAL MÉDICO Y DE AUXILIARES.",
+    "autorizacion_hoja2": "Yo, {nombre}, con documento de identidad No. {documento} expedida en {expedida}, acepto que se me explicó y entendí en forma clara la razón de la remisión en ambulancia básica, así como los riesgos del mismo y las posibles complicaciones para la salud o la vida del paciente {paciente} con documento de identidad No. {documento_paciente} de {edad} años, fecha de nacimiento {fecha_nacimiento}.\n\nTuve la oportunidad de realizar todas las preguntas que me parecieron de importancia y se me respondieron en forma adecuada.\n\nPor lo anterior autorizo al BENEMÉRITO CUERPO DE BOMBEROS VOLUNTARIOS DE PITALITO en su nombre a la tripulación de la unidad móvil No. {placa} para realizar el traslado del señor(a) en mención, así como realizar todo los procedimientos que el médico o personal auxiliar de la unidad considere necesario y renuncio a repercutir legalmente contra la Institución, lo mismo que contra su personal médico y de auxiliares."
+  },
+  "secciones": [
+    {
+      "id": "servicio", "titulo": "Servicio", "fase": 1, "hoja": 1,
+      "campos": [
+        { "id": "consecutivo", "etiqueta": "No. de APH (consecutivo)", "tipo": "texto", "inputmode": "numeric", "obligatorio": true, "patron": "^\\d{1,8}$", "placeholder": "Ej.: 7545",
+          "ayuda": "Por ahora se escribe a mano: el número de la hoja de la libreta que corresponde a este servicio." },
+        { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha", "obligatorio": true, "defecto": "hoy", "ancho": "medio" },
+        { "id": "placa", "etiqueta": "Placa ambulancia", "tipo": "lista", "catalogo": "ambulancias", "obligatorio": true, "defecto": "@ambulancia", "ancho": "medio" },
+        { "id": "tipo_traslado", "etiqueta": "Tipo de traslado", "tipo": "opcion", "opciones": ["TAB", "TAM", "APH"], "obligatorio": true, "defecto": "TAB" },
+        { "id": "conductor", "etiqueta": "Conductor", "tipo": "persona", "rol": "conductor", "obligatorio": true },
+        { "id": "auxiliar", "etiqueta": "Auxiliar", "tipo": "persona", "rol": "auxiliar", "obligatorio": true, "defecto": "@persona" },
+        { "id": "medico", "etiqueta": "Médico de la ambulancia", "tipo": "persona", "rol": "medico", "ayuda": "Vacío si no va médico (en el formato sale NO)." },
+        { "id": "origen", "etiqueta": "Origen", "tipo": "texto", "obligatorio": true, "placeholder": "Dirección donde se recoge al paciente" },
+        { "id": "destino", "etiqueta": "Destino", "tipo": "lista", "catalogo": "destinos", "obligatorio": true, "obligatorioSi": { "campo": "atencion.trasladado", "distinto": "NO" } },
+        { "id": "hora_despacho", "etiqueta": "Hora de despacho", "tipo": "hora", "obligatorio": true, "ancho": "medio" },
+        { "id": "hora_llegada", "etiqueta": "Hora de llegada", "tipo": "hora", "ancho": "medio" }
+      ]
+    },
+    {
+      "id": "paciente", "titulo": "Paciente", "fase": 1, "hoja": 1,
+      "campos": [
+        { "id": "nombres", "etiqueta": "Nombres", "tipo": "texto", "obligatorio": true, "mayusculas": true },
+        { "id": "primer_apellido", "etiqueta": "Primer apellido", "tipo": "texto", "obligatorio": true, "mayusculas": true, "ancho": "medio" },
+        { "id": "segundo_apellido", "etiqueta": "Segundo apellido", "tipo": "texto", "mayusculas": true, "ancho": "medio" },
+        { "id": "tipo_documento", "etiqueta": "Tipo de documento", "tipo": "opcion", "opciones": ["CC", "TI", "RC", "CE", "PA", "PPT", "Sin documento"], "obligatorio": true, "defecto": "CC" },
+        { "id": "documento", "etiqueta": "Número de identificación", "tipo": "texto", "inputmode": "numeric", "obligatorio": true, "mostrarSi": { "campo": "paciente.tipo_documento", "distinto": "Sin documento" } },
+        { "id": "historia_clinica", "etiqueta": "Historia clínica No.", "tipo": "texto", "inputmode": "numeric", "copiar": { "de": "paciente.documento", "texto": "Igual al documento" }, "ayuda": "Si se deja vacía, en el formato sale el número de documento." },
+        { "id": "fecha_nacimiento", "etiqueta": "Fecha de nacimiento", "tipo": "fecha", "ancho": "medio" },
+        { "id": "edad", "etiqueta": "Edad", "tipo": "numero", "obligatorio": true, "calcular": "edad", "min": 0, "max": 130, "ancho": "cuarto" },
+        { "id": "edad_unidad", "etiqueta": "Unidad", "tipo": "opcion", "opciones": ["años", "meses", "días"], "defecto": "años", "ancho": "cuarto" },
+        { "id": "sexo", "etiqueta": "Sexo", "tipo": "opcion", "opciones": ["Femenino", "Masculino", "Indeterminado"], "obligatorio": true },
+        { "id": "telefono", "etiqueta": "Teléfono", "tipo": "tel" },
+        { "id": "direccion", "etiqueta": "Dirección", "tipo": "texto", "copiar": { "de": "servicio.origen", "texto": "Igual al origen" } },
+        { "id": "entidad", "etiqueta": "Entidad responsable (EPS / SOAT)", "tipo": "lista", "catalogo": "entidades", "obligatorio": true },
+        { "id": "acompanante", "etiqueta": "Acompañante", "tipo": "texto", "placeholder": "Nombre completo (si hay)" },
+        { "id": "acompanante_telefono", "etiqueta": "Teléfono del acompañante", "tipo": "tel", "ayuda": "No está en el papel; sirve para la encuesta por teléfono." }
+      ]
+    },
+    {
+      "id": "atencion", "titulo": "Motivo y diagnóstico", "fase": 1, "hoja": 1,
+      "campos": [
+        { "id": "motivo", "etiqueta": "Motivo de atención", "tipo": "lista", "opciones": ["Enfermedad general", "Accidente de tránsito", "Accidente laboral", "Accidente casero", "Agresión", "Otro"], "obligatorio": true },
+        { "id": "diagnostico", "etiqueta": "Diagnóstico", "tipo": "textolargo", "obligatorio": true },
+        { "id": "trasladado", "etiqueta": "Trasladado", "tipo": "sino", "obligatorio": true, "defecto": "SI" },
+        { "id": "motivo_no_traslado", "etiqueta": "¿Por qué no se trasladó?", "tipo": "texto", "obligatorio": true, "mostrarSi": { "campo": "atencion.trasladado", "igual": "NO" } }
+      ]
+    },
+    {
+      "id": "signos", "titulo": "Estado y signos vitales", "fase": 1, "hoja": 1,
+      "campos": [
+        { "id": "conciencia", "etiqueta": "Examen físico pretraslado", "tipo": "opcion", "opciones": ["Consciente", "Somnoliento", "Inconsciente"], "obligatorio": true },
+        { "id": "tomas", "etiqueta": "Signos vitales", "tipo": "tabla", "obligatorio": true, "filasMin": 1, "textoAgregar": "Agregar otra toma",
+          "ayuda": "La primera toma es la que sale en el formato. Se pueden agregar más.",
+          "columnas": [
+            { "id": "hora", "etiqueta": "Hora", "tipo": "hora", "defecto": "ahora" },
+            { "id": "fc", "etiqueta": "FC x min", "tipo": "numero", "min": 0, "max": 300 },
+            { "id": "fr", "etiqueta": "FR x min", "tipo": "numero", "min": 0, "max": 80 },
+            { "id": "pa", "etiqueta": "PA mmHg", "tipo": "texto", "inputmode": "numeric", "placeholder": "120/80", "patron": "^\\d{2,3}/\\d{2,3}$" },
+            { "id": "spo2", "etiqueta": "SpO2 %", "tipo": "numero", "min": 0, "max": 100 },
+            { "id": "temp", "etiqueta": "T° °C", "tipo": "numero", "min": 25, "max": 45, "paso": "0.1" },
+            { "id": "glasgow", "etiqueta": "Glasgow /15", "tipo": "numero", "min": 3, "max": 15 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autorizacion", "titulo": "Autorización del traslado", "fase": 1, "hoja": 2,
+      "campos": [
+        { "id": "firmante", "etiqueta": "¿Quién autoriza?", "tipo": "opcion", "opciones": ["Paciente", "Acompañante", "Nadie puede firmar"], "obligatorio": true },
+        { "id": "motivo_sin_firma", "etiqueta": "¿Por qué nadie firma?", "tipo": "texto", "obligatorio": true, "placeholder": "Ej.: paciente inconsciente y sin acompañante", "mostrarSi": { "campo": "autorizacion.firmante", "igual": "Nadie puede firmar" } },
+        { "id": "nombre", "etiqueta": "Nombre de quien autoriza", "tipo": "texto", "obligatorio": true, "mayusculas": true , "mostrarSi": { "campo": "autorizacion.firmante", "distinto": "Nadie puede firmar" } },
+        { "id": "documento", "etiqueta": "Documento de identidad No.", "tipo": "texto", "inputmode": "numeric", "obligatorio": true, "ancho": "medio" , "mostrarSi": { "campo": "autorizacion.firmante", "distinto": "Nadie puede firmar" } },
+        { "id": "expedida_en", "etiqueta": "Expedida en", "tipo": "texto", "defecto": "Pitalito - Huila", "ancho": "medio" , "mostrarSi": { "campo": "autorizacion.firmante", "distinto": "Nadie puede firmar" } },
+        { "id": "texto", "etiqueta": "Lea o muestre este texto a quien firma", "tipo": "info", "texto": "autorizacion_hoja2" , "mostrarSi": { "campo": "autorizacion.firmante", "distinto": "Nadie puede firmar" } },
+        { "id": "firma", "etiqueta": "Firma del paciente o familiar responsable", "tipo": "firma", "obligatorio": true , "mostrarSi": { "campo": "autorizacion.firmante", "distinto": "Nadie puede firmar" } }
+      ]
+    },
+    {
+      "id": "entrega", "titulo": "Entrega en el hospital", "fase": 1, "hoja": 1,
+      "campos": [
+        { "id": "hora_entrega", "etiqueta": "Hora de entrega", "tipo": "hora", "obligatorio": true, "mostrarSi": { "campo": "atencion.trasladado", "distinto": "NO" } },
+        { "id": "medico_receptor", "etiqueta": "Recibe médico de institución receptora", "tipo": "medico", "obligatorio": true, "mostrarSi": { "campo": "atencion.trasladado", "distinto": "NO" } }
+      ]
+    },
+    {
+      "id": "escena", "titulo": "Datos de la escena", "fase": 2, "hoja": 1,
+      "campos": [
+        { "id": "relato", "etiqueta": "Datos de la escena", "tipo": "textolargo", "obligatorio": true, "filas": 8,
+          "placeholder": "Cómo y dónde se encontró al paciente, quién informó, qué se le hizo y a dónde se llevó." }
+      ]
+    },
+    {
+      "id": "antecedentes", "titulo": "Antecedentes", "fase": 2, "hoja": 1,
+      "campos": [
+        { "id": "clinicos", "etiqueta": "Antecedentes clínicos", "tipo": "sino", "obligatorio": true },
+        { "id": "clinicos_cual", "etiqueta": "¿Cuáles?", "tipo": "texto", "obligatorio": true, "mostrarSi": { "campo": "antecedentes.clinicos", "igual": "SI" } },
+        { "id": "alergias", "etiqueta": "Alergias a medicamentos", "tipo": "sino", "obligatorio": true },
+        { "id": "alergias_cual", "etiqueta": "¿Cuáles?", "tipo": "texto", "obligatorio": true, "mostrarSi": { "campo": "antecedentes.alergias", "igual": "SI" } },
+        { "id": "g", "etiqueta": "G", "tipo": "numero", "min": 0, "ancho": "quinto", "grupo": "Antecedentes gineco-obstétricos", "mostrarSi": { "campo": "paciente.sexo", "igual": "Femenino" } },
+        { "id": "p", "etiqueta": "P", "tipo": "numero", "min": 0, "ancho": "quinto", "mostrarSi": { "campo": "paciente.sexo", "igual": "Femenino" } },
+        { "id": "a", "etiqueta": "A", "tipo": "numero", "min": 0, "ancho": "quinto", "mostrarSi": { "campo": "paciente.sexo", "igual": "Femenino" } },
+        { "id": "c", "etiqueta": "C", "tipo": "numero", "min": 0, "ancho": "quinto", "mostrarSi": { "campo": "paciente.sexo", "igual": "Femenino" } },
+        { "id": "v", "etiqueta": "V", "tipo": "numero", "min": 0, "ancho": "quinto", "mostrarSi": { "campo": "paciente.sexo", "igual": "Femenino" } }
+      ]
+    },
+    {
+      "id": "medicamentos", "titulo": "Medicamentos", "fase": 2, "hoja": 1,
+      "campos": [
+        { "id": "lista", "etiqueta": "Medicamentos administrados", "tipo": "tabla", "filasMin": 0, "textoAgregar": "Agregar medicamento",
+          "ayuda": "Si no se administró ninguno, deje la lista vacía (en el formato sale //).",
+          "columnas": [
+            { "id": "descripcion", "etiqueta": "Descripción", "tipo": "texto" },
+            { "id": "dosis", "etiqueta": "Dosis", "tipo": "texto" },
+            { "id": "via", "etiqueta": "Vía", "tipo": "lista", "lista": "vias" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "examen", "titulo": "Examen físico", "fase": 2, "hoja": 1,
+      "campos": [
+        { "id": "sistemas", "etiqueta": "Examen por sistemas", "tipo": "sistemas", "obligatorio": true,
+          "items": [
+            { "id": "cabeza", "etiqueta": "Cabeza" },
+            { "id": "cara", "etiqueta": "Cara" },
+            { "id": "cuello", "etiqueta": "Cuello" },
+            { "id": "torax", "etiqueta": "Tórax" },
+            { "id": "abdomen", "etiqueta": "Abdomen" },
+            { "id": "genitales", "etiqueta": "Genitales" },
+            { "id": "extremidades", "etiqueta": "Extremidades" },
+            { "id": "piel", "etiqueta": "Piel" },
+            { "id": "neurologico", "etiqueta": "Neurológico" }
+          ]
+        },
+        { "id": "otros", "etiqueta": "Otros", "tipo": "texto" }
+      ]
+    },
+    {
+      "id": "procedimientos", "titulo": "Procedimientos en el traslado", "fase": 2, "hoja": 1,
+      "campos": [
+        { "id": "lista", "etiqueta": "Procedimientos durante el traslado", "tipo": "multiopcion", "obligatorio": true,
+          "opciones": ["Inmovilización", "Monitoreo", "Apoyo psicológico", "Oxigenoterapia", "Control de hemorragia", "Curación", "Canalización de vena", "Glucometría", "Posición de confort", "Manejo de vía aérea", "RCP"] },
+        { "id": "otros", "etiqueta": "Otros procedimientos", "tipo": "texto" }
+      ]
+    },
+    {
+      "id": "evolucion", "titulo": "Nota de enfermería", "fase": 2, "hoja": 3,
+      "campos": [
+        { "id": "notas", "etiqueta": "Nota de enfermería o evolución médica", "tipo": "tabla", "filasMin": 0, "textoAgregar": "Agregar nota",
+          "columnas": [
+            { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha", "defecto": "=servicio.fecha" },
+            { "id": "hora", "etiqueta": "Hora", "tipo": "hora", "defecto": "ahora" },
+            { "id": "nota", "etiqueta": "Nota", "tipo": "textolargo" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consumo", "titulo": "Nota de consumo", "fase": 2, "hoja": 3,
+      "campos": [
+        { "id": "items", "etiqueta": "Insumos usados", "tipo": "tabla", "filasMin": 0, "textoAgregar": "Agregar insumo", "total": "valor",
+          "columnas": [
+            { "id": "cantidad", "etiqueta": "Cant.", "tipo": "numero", "min": 0, "defecto": "1" },
+            { "id": "detalle", "etiqueta": "Detalle", "tipo": "lista", "catalogo": "insumos" },
+            { "id": "valor", "etiqueta": "Valor total", "tipo": "numero", "min": 0 }
+          ]
+        },
+        { "id": "responsable", "etiqueta": "Responsable", "tipo": "persona", "defecto": "=servicio.auxiliar" }
+      ]
+    },
+    {
+      "id": "encuesta", "titulo": "Encuesta de satisfacción", "fase": 2, "hoja": 4,
+      "campos": [
+        { "id": "estado", "etiqueta": "Estado de la encuesta", "tipo": "opcion", "opciones": ["Pendiente", "Respondida", "No quiso responder", "No se pudo contactar"], "obligatorio": true, "defecto": "Pendiente" },
+        { "id": "seguridad_social", "etiqueta": "Seguridad social", "tipo": "opcion", "opciones": ["Subsidiado", "Contributivo", "Particular", "Pobre no asegurada", "Especial"], "obligatorio": true, "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "celular", "etiqueta": "Número de celular", "tipo": "tel", "copiar": { "de": "paciente.telefono", "texto": "Igual al del paciente" }, "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "servicio", "etiqueta": "Servicio que consulta", "tipo": "opcion", "opciones": ["TAB", "TAM", "APH"], "defecto": "=servicio.tipo_traslado", "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "quien_contesta", "etiqueta": "Quién contesta", "tipo": "texto", "ancho": "medio", "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "telefono", "etiqueta": "Teléfono", "tipo": "tel", "ancho": "medio", "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "tiempo_atencion", "etiqueta": "Al solicitar el servicio, ¿cuál fue el tiempo aproximado de atención?", "tipo": "opcion", "opciones": ["De 5 a 10 minutos", "De 10 a 20 minutos", "Media hora", "Una hora", "Más de una hora"], "obligatorio": true, "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "calificaciones", "etiqueta": "Humanización del personal", "tipo": "escala", "lista": "calificacion", "obligatorio": true, "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" },
+          "preguntas": [
+            { "id": "atencion_traslado", "etiqueta": "¿Cómo calificaría la atención recibida en el traslado?" },
+            { "id": "trato_personal", "etiqueta": "Su percepción sobre el trato del personal que labora fue" },
+            { "id": "informacion", "etiqueta": "La atención e información entregada fue" },
+            { "id": "limpieza", "etiqueta": "La limpieza y estado de las ambulancias fue" },
+            { "id": "comodidad", "etiqueta": "La comodidad y confort prestado por las ambulancias fue" },
+            { "id": "experiencia_global", "etiqueta": "¿Cómo calificaría su experiencia global respecto a los servicios de salud que ha recibido?" }
+          ]
+        },
+        { "id": "recomendaria", "etiqueta": "¿Recomendaría a sus familiares y amigos esta IPS?", "tipo": "opcion", "opciones": ["Definitivamente sí", "Probablemente sí", "Definitivamente no", "Probablemente no", "No"], "obligatorio": true, "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } },
+        { "id": "firma", "etiqueta": "Firma del paciente o acompañante", "tipo": "firma", "mostrarSi": { "campo": "encuesta.estado", "igual": "Respondida" } }
+      ]
+    },
+    {
+      "id": "firmas", "titulo": "Firmas de la tripulación", "fase": 2, "hoja": 2,
+      "campos": [
+        { "id": "tripulacion", "etiqueta": "Firmas de conductor, auxiliar y médico", "tipo": "firmasTripulacion", "obligatorio": true,
+          "ayuda": "Cada uno firma con su PIN (si tiene la firma registrada) o en la pantalla." },
+        { "id": "entrega_por", "etiqueta": "Firma médico o auxiliar que entrega (hoja 1)", "tipo": "persona", "deTripulacion": true, "obligatorio": true, "defecto": "=servicio.auxiliar", "mostrarSi": { "campo": "atencion.trasladado", "distinto": "NO" } }
+      ]
+    }
+  ]
+}

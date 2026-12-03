@@ -1,0 +1,1043 @@
+{
+ "id": "m3",
+ "version": 1,
+ "nombre": "Inventario lista de chequeo diario M-3",
+ "formato": {
+  "codigo": "",
+  "version": "",
+  "vigencia": ""
+ },
+ "maquina": {
+  "codigo": "M-3",
+  "placa": "OYV-006",
+  "tipo": "Máquina extintora Freightliner"
+ },
+ "usa_vencimiento": false,
+ "secciones": [
+  {
+   "nombre": "Cabina",
+   "items": [
+    {
+     "nombre": "Monitor de reversa",
+     "cantidad": 1,
+     "id": "cabina/monitor-de-reversa"
+    },
+    {
+     "nombre": "SCBA Survivair 4500 con máscara",
+     "cantidad": 4,
+     "id": "cabina/scba-survivair-4500-con-mascara"
+    },
+    {
+     "nombre": "Llave maestra para ascensores",
+     "cantidad": 1,
+     "id": "cabina/llave-maestra-para-ascensores"
+    },
+    {
+     "nombre": "Balletilla",
+     "cantidad": 1,
+     "id": "cabina/balletilla"
+    },
+    {
+     "nombre": "Paleta pare y siga",
+     "cantidad": 1,
+     "id": "cabina/paleta-pare-y-siga"
+    },
+    {
+     "nombre": "Radio sirena (8REF-PA:300 series)",
+     "cantidad": 1,
+     "id": "cabina/radio-sirena-8ref-pa-300-series"
+    },
+    {
+     "nombre": "Portavasos",
+     "cantidad": 1,
+     "id": "cabina/portavasos"
+    },
+    {
+     "nombre": "Llaves de las puertas",
+     "cantidad": 1,
+     "id": "cabina/llaves-de-las-puertas"
+    }
+   ],
+   "id": "cabina"
+  },
+  {
+   "nombre": "Gaveta superior",
+   "items": [
+    {
+     "nombre": "Guía de respuesta en caso de emergencia GRE 2016",
+     "cantidad": 1,
+     "id": "gaveta-superior/guia-de-respuesta-en-caso-de-emergencia-gre-2016"
+    },
+    {
+     "nombre": "Cinta métrica de 5 m",
+     "cantidad": 1,
+     "id": "gaveta-superior/cinta-metrica-de-5-m"
+    },
+    {
+     "nombre": "Documentos (SOAT, tecnomecánica, tarjeta)",
+     "cantidad": 1,
+     "id": "gaveta-superior/documentos-soat-tecnomecanica-tarjeta"
+    }
+   ],
+   "id": "gaveta-superior"
+  },
+  {
+   "nombre": "Gaveta inferior",
+   "items": [
+    {
+     "nombre": "Manguera en espiral con boquilla",
+     "cantidad": 1,
+     "id": "gaveta-inferior/manguera-en-espiral-con-boquilla"
+    },
+    {
+     "nombre": "Linterna Streamlight recargable grande",
+     "cantidad": 1,
+     "id": "gaveta-inferior/linterna-streamlight-recargable-grande"
+    },
+    {
+     "nombre": "Brújula",
+     "cantidad": 1,
+     "id": "gaveta-inferior/brujula"
+    },
+    {
+     "nombre": "Celdas para abejas",
+     "cantidad": 2,
+     "id": "gaveta-inferior/celdas-para-abejas"
+    },
+    {
+     "nombre": "Cuña de madera (para cilindros)",
+     "cantidad": 3,
+     "id": "gaveta-inferior/cuna-de-madera-para-cilindros"
+    }
+   ],
+   "id": "gaveta-inferior"
+  },
+  {
+   "nombre": "Gabinete central (piso) cabina",
+   "items": [
+    {
+     "nombre": "Segueta",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/segueta"
+    },
+    {
+     "nombre": "Decámetro",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/decametro"
+    },
+    {
+     "nombre": "Chaleco salvavidas",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/chaleco-salvavidas"
+    },
+    {
+     "nombre": "Linterna con extensión",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/linterna-con-extension"
+    },
+    {
+     "nombre": "Par de guantes dieléctricos",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/par-de-guantes-dielectricos"
+    },
+    {
+     "nombre": "Binoculares",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/binoculares"
+    },
+    {
+     "nombre": "Polea doble",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/polea-doble"
+    },
+    {
+     "nombre": "Pata de cabra",
+     "cantidad": 2,
+     "id": "gabinete-central-piso-cabina/pata-de-cabra"
+    },
+    {
+     "nombre": "Regla escuadra",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/regla-escuadra"
+    },
+    {
+     "nombre": "Serrucho carpintero",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/serrucho-carpintero"
+    },
+    {
+     "nombre": "Manguera de presión",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/manguera-de-presion"
+    },
+    {
+     "nombre": "Toldillo",
+     "cantidad": 1,
+     "id": "gabinete-central-piso-cabina/toldillo"
+    }
+   ],
+   "id": "gabinete-central-piso-cabina"
+  },
+  {
+   "nombre": "Gabinete izquierdo estribo",
+   "items": [
+    {
+     "nombre": "Pera con cheque de 2½\"",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/pera-con-cheque-de-212"
+    },
+    {
+     "nombre": "Canastilla de 2½\"",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/canastilla-de-212"
+    },
+    {
+     "nombre": "Y con cierre de 2½\" a 1½\"",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/y-con-cierre-de-212-a-112"
+    },
+    {
+     "nombre": "Hachuela",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/hachuela"
+    },
+    {
+     "nombre": "Llave para hidrante",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/llave-para-hidrante"
+    },
+    {
+     "nombre": "Llave T cuadrada",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/llave-t-cuadrada"
+    },
+    {
+     "nombre": "Llave para tubo",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/llave-para-tubo"
+    },
+    {
+     "nombre": "Llaves estándar",
+     "cantidad": 3,
+     "id": "gabinete-izquierdo-estribo/llaves-estandar"
+    },
+    {
+     "nombre": "Llave hechiza",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/llave-hechiza"
+    },
+    {
+     "nombre": "Pitón de bronce de 1½\"",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/piton-de-bronce-de-112"
+    },
+    {
+     "nombre": "Pitón de bronce de 2½\"",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/piton-de-bronce-de-212"
+    },
+    {
+     "nombre": "Pitón de galonaje de 1½\"",
+     "cantidad": 2,
+     "id": "gabinete-izquierdo-estribo/piton-de-galonaje-de-112"
+    },
+    {
+     "nombre": "Unión macho de 2½\" tipo bombero",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/union-macho-de-212-tipo-bombero"
+    },
+    {
+     "nombre": "Unión macho de 1½\" tipo bombero",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/union-macho-de-112-tipo-bombero"
+    },
+    {
+     "nombre": "Unión de 1½\" hechiza",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/union-de-112-hechiza"
+    },
+    {
+     "nombre": "Unión hembra en aluminio de 2½\"",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/union-hembra-en-aluminio-de-212"
+    },
+    {
+     "nombre": "Unión hembra en aluminio de 1½\"",
+     "cantidad": 3,
+     "id": "gabinete-izquierdo-estribo/union-hembra-en-aluminio-de-112"
+    },
+    {
+     "nombre": "Reducción de 2½\" a 1½\" bronce",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/reduccion-de-212-a-112-bronce"
+    },
+    {
+     "nombre": "Gato hidráulico 20 toneladas",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-estribo/gato-hidraulico-20-toneladas"
+    }
+   ],
+   "id": "gabinete-izquierdo-estribo"
+  },
+  {
+   "nombre": "Gabinete izquierdo delantero · alta",
+   "items": [
+    {
+     "nombre": "Caretas de apicultura",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-alta/caretas-de-apicultura"
+    },
+    {
+     "nombre": "Kit Sistema Comando de Incidentes",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-alta/kit-sistema-comando-de-incidentes"
+    },
+    {
+     "nombre": "Extintor ABC de 30 lb",
+     "cantidad": 2,
+     "id": "gabinete-izquierdo-delantero-alta/extintor-abc-de-30-lb"
+    },
+    {
+     "nombre": "Trajes de apicultura",
+     "cantidad": 3,
+     "id": "gabinete-izquierdo-delantero-alta/trajes-de-apicultura"
+    }
+   ],
+   "id": "gabinete-izquierdo-delantero-alta"
+  },
+  {
+   "nombre": "Gabinete izquierdo delantero · baja",
+   "items": [
+    {
+     "nombre": "Extintor ABC de 30 lb",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/extintor-abc-de-30-lb"
+    },
+    {
+     "nombre": "Extintor Solkaflam de 3.700 g",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/extintor-solkaflam-de-3-700-g"
+    },
+    {
+     "nombre": "Traje de acercamiento Cap. Cruz Faiber",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/traje-de-acercamiento-cap-cruz-faiber"
+    },
+    {
+     "nombre": "SCBA Cap. Faiber Cruz",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/scba-cap-faiber-cruz"
+    },
+    {
+     "nombre": "Pala portátil",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/pala-portatil"
+    },
+    {
+     "nombre": "Detector de proximidad de alto voltaje",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/detector-de-proximidad-de-alto-voltaje"
+    },
+    {
+     "nombre": "Machete con funda",
+     "cantidad": 5,
+     "id": "gabinete-izquierdo-delantero-baja/machete-con-funda"
+    },
+    {
+     "nombre": "Atomizador",
+     "cantidad": 1,
+     "id": "gabinete-izquierdo-delantero-baja/atomizador"
+    }
+   ],
+   "id": "gabinete-izquierdo-delantero-baja"
+  },
+  {
+   "nombre": "Gabinete central izquierdo",
+   "items": [
+    {
+     "nombre": "Cizalla",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/cizalla"
+    },
+    {
+     "nombre": "Extintor tipo A de 2,5 gal",
+     "cantidad": 2,
+     "id": "gabinete-central-izquierdo/extintor-tipo-a-de-2-5-gal"
+    },
+    {
+     "nombre": "Motosierra Stihl 180",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/motosierra-stihl-180"
+    },
+    {
+     "nombre": "Galón dosificador",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/galon-dosificador"
+    },
+    {
+     "nombre": "Motosierra Stihl 382",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/motosierra-stihl-382"
+    },
+    {
+     "nombre": "Hacha pico tipo bombero",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/hacha-pico-tipo-bombero"
+    },
+    {
+     "nombre": "Pinzas para reptiles",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/pinzas-para-reptiles"
+    },
+    {
+     "nombre": "Halligan",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/halligan"
+    },
+    {
+     "nombre": "Cinta perimetral",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/cinta-perimetral"
+    },
+    {
+     "nombre": "Hacha tipo leñador",
+     "cantidad": 1,
+     "id": "gabinete-central-izquierdo/hacha-tipo-lenador"
+    }
+   ],
+   "id": "gabinete-central-izquierdo"
+  },
+  {
+   "nombre": "Bolso para instalación de extintores",
+   "items": [
+    {
+     "nombre": "Taladro Black and Decker",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/taladro-black-and-decker"
+    },
+    {
+     "nombre": "Martillo",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/martillo"
+    },
+    {
+     "nombre": "Llave expansiva N° 6",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/llave-expansiva-n-6"
+    },
+    {
+     "nombre": "Lima redonda",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/lima-redonda"
+    },
+    {
+     "nombre": "Lima plana",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/lima-plana"
+    },
+    {
+     "nombre": "Destornillador pequeño",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/destornillador-pequeno"
+    },
+    {
+     "nombre": "Llave de copa motosierra",
+     "cantidad": 1,
+     "id": "bolso-para-instalacion-de-extintores/llave-de-copa-motosierra"
+    },
+    {
+     "nombre": "Brocha",
+     "cantidad": 2,
+     "id": "bolso-para-instalacion-de-extintores/brocha"
+    }
+   ],
+   "id": "bolso-para-instalacion-de-extintores"
+  },
+  {
+   "nombre": "Gabinete pasante lateral izquierdo",
+   "items": [
+    {
+     "nombre": "Tabla Miller con cintas",
+     "cantidad": 1,
+     "id": "gabinete-pasante-lateral-izquierdo/tabla-miller-con-cintas"
+    },
+    {
+     "nombre": "Conos de 90 cm",
+     "cantidad": 4,
+     "id": "gabinete-pasante-lateral-izquierdo/conos-de-90-cm"
+    },
+    {
+     "nombre": "Pértiga dieléctrica 12 m Hastings",
+     "cantidad": 1,
+     "id": "gabinete-pasante-lateral-izquierdo/pertiga-dielectrica-12-m-hastings"
+    },
+    {
+     "nombre": "Tramo de lona de 1½\" (trabajo)",
+     "cantidad": 3,
+     "id": "gabinete-pasante-lateral-izquierdo/tramo-de-lona-de-112-trabajo"
+    }
+   ],
+   "id": "gabinete-pasante-lateral-izquierdo"
+  },
+  {
+   "nombre": "Gabinete posterior · alta",
+   "items": [
+    {
+     "nombre": "Bolso RIT",
+     "cantidad": 1,
+     "id": "gabinete-posterior-alta/bolso-rit"
+    },
+    {
+     "nombre": "Máscara SCBA Sto. Duque",
+     "cantidad": 1,
+     "id": "gabinete-posterior-alta/mascara-scba-sto-duque"
+    },
+    {
+     "nombre": "SCBA Sto. Duque Leoncio",
+     "cantidad": 1,
+     "id": "gabinete-posterior-alta/scba-sto-duque-leoncio"
+    }
+   ],
+   "id": "gabinete-posterior-alta"
+  },
+  {
+   "nombre": "Gabinete posterior · baja",
+   "items": [
+    {
+     "nombre": "Garlanchas",
+     "cantidad": 3,
+     "id": "gabinete-posterior-baja/garlanchas"
+    },
+    {
+     "nombre": "Palas",
+     "cantidad": 2,
+     "id": "gabinete-posterior-baja/palas"
+    },
+    {
+     "nombre": "Pica",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/pica"
+    },
+    {
+     "nombre": "Pica de bronce",
+     "cantidad": 2,
+     "id": "gabinete-posterior-baja/pica-de-bronce"
+    },
+    {
+     "nombre": "Barra",
+     "cantidad": 3,
+     "id": "gabinete-posterior-baja/barra"
+    },
+    {
+     "nombre": "Garfio",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/garfio"
+    },
+    {
+     "nombre": "Pata de cabra",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/pata-de-cabra"
+    },
+    {
+     "nombre": "Llave triangular",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/llave-triangular"
+    },
+    {
+     "nombre": "Mandarria de 10 lb",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/mandarria-de-10-lb"
+    },
+    {
+     "nombre": "Llave cuadrante",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/llave-cuadrante"
+    },
+    {
+     "nombre": "Rastrillo cegador",
+     "cantidad": 3,
+     "id": "gabinete-posterior-baja/rastrillo-cegador"
+    },
+    {
+     "nombre": "Núcleo para captura de abejas",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/nucleo-para-captura-de-abejas"
+    },
+    {
+     "nombre": "Extensión dieléctrica de 1,5 m",
+     "cantidad": 1,
+     "id": "gabinete-posterior-baja/extension-dielectrica-de-1-5-m"
+    }
+   ],
+   "id": "gabinete-posterior-baja"
+  },
+  {
+   "nombre": "Gabinete pasante lateral derecho",
+   "items": [
+    {
+     "nombre": "Bomba de espalda Royal Condor",
+     "cantidad": 1,
+     "id": "gabinete-pasante-lateral-derecho/bomba-de-espalda-royal-condor"
+    },
+    {
+     "nombre": "Galones de AFFF",
+     "cantidad": 2,
+     "id": "gabinete-pasante-lateral-derecho/galones-de-afff"
+    }
+   ],
+   "id": "gabinete-pasante-lateral-derecho"
+  },
+  {
+   "nombre": "Bolso de rescate",
+   "items": [
+    {
+     "nombre": "Cuerda dinámica de 50 m",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/cuerda-dinamica-de-50-m"
+    },
+    {
+     "nombre": "Silla de rescate Petzl",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/silla-de-rescate-petzl"
+    },
+    {
+     "nombre": "Protectores de cuerda",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/protectores-de-cuerda"
+    },
+    {
+     "nombre": "Tie off #3",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/tie-off-3"
+    },
+    {
+     "nombre": "Tie off #6",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/tie-off-6"
+    },
+    {
+     "nombre": "Cinta cerrada",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/cinta-cerrada"
+    },
+    {
+     "nombre": "Cinta tubular",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/cinta-tubular"
+    },
+    {
+     "nombre": "Eslinga de posicionamiento",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/eslinga-de-posicionamiento"
+    },
+    {
+     "nombre": "Arnés cuerpo completo Petzl",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/arnes-cuerpo-completo-petzl"
+    },
+    {
+     "nombre": "Guantes (par)",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/guantes-par"
+    },
+    {
+     "nombre": "Casco Petzl",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/casco-petzl"
+    },
+    {
+     "nombre": "Mosquetón 23 kN",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/mosqueton-23-kn"
+    },
+    {
+     "nombre": "Mosquetón 72 kN",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/mosqueton-72-kn"
+    },
+    {
+     "nombre": "Bloqueador",
+     "cantidad": 1,
+     "id": "bolso-de-rescate/bloqueador"
+    },
+    {
+     "nombre": "Poleas dobles",
+     "cantidad": 2,
+     "id": "bolso-de-rescate/poleas-dobles"
+    }
+   ],
+   "id": "bolso-de-rescate"
+  },
+  {
+   "nombre": "Bolso de rescate · bolsillo izquierdo",
+   "items": [
+    {
+     "nombre": "Ochos",
+     "cantidad": 2,
+     "id": "bolso-de-rescate-bolsillo-izquierdo/ochos"
+    },
+    {
+     "nombre": "Mosquetón 23 kN",
+     "cantidad": 2,
+     "id": "bolso-de-rescate-bolsillo-izquierdo/mosqueton-23-kn"
+    },
+    {
+     "nombre": "Mosquetón 72 kN",
+     "cantidad": 2,
+     "id": "bolso-de-rescate-bolsillo-izquierdo/mosqueton-72-kn"
+    },
+    {
+     "nombre": "Polea sencilla CMI (35,6 kN)",
+     "cantidad": 2,
+     "id": "bolso-de-rescate-bolsillo-izquierdo/polea-sencilla-cmi-35-6-kn"
+    },
+    {
+     "nombre": "Placa multianclaje",
+     "cantidad": 1,
+     "id": "bolso-de-rescate-bolsillo-izquierdo/placa-multianclaje"
+    }
+   ],
+   "id": "bolso-de-rescate-bolsillo-izquierdo"
+  },
+  {
+   "nombre": "Bolso de rescate · bolsillo derecho",
+   "items": [
+    {
+     "nombre": "Linterna Petzl con batería para casco",
+     "cantidad": 2,
+     "id": "bolso-de-rescate-bolsillo-derecho/linterna-petzl-con-bateria-para-casco"
+    },
+    {
+     "nombre": "Bloqueador",
+     "cantidad": 1,
+     "id": "bolso-de-rescate-bolsillo-derecho/bloqueador"
+    }
+   ],
+   "id": "bolso-de-rescate-bolsillo-derecho"
+  },
+  {
+   "nombre": "Gabinete central derecho",
+   "items": [
+    {
+     "nombre": "Motobomba",
+     "cantidad": 1,
+     "id": "gabinete-central-derecho/motobomba"
+    },
+    {
+     "nombre": "Planta eléctrica Honda 3.5 G1600",
+     "cantidad": 1,
+     "id": "gabinete-central-derecho/planta-electrica-honda-3-5-g1600"
+    },
+    {
+     "nombre": "Ahumador",
+     "cantidad": 1,
+     "id": "gabinete-central-derecho/ahumador"
+    },
+    {
+     "nombre": "Maderos",
+     "cantidad": 2,
+     "id": "gabinete-central-derecho/maderos"
+    },
+    {
+     "nombre": "Cuñas",
+     "cantidad": 4,
+     "id": "gabinete-central-derecho/cunas"
+    },
+    {
+     "nombre": "Tacos",
+     "cantidad": 6,
+     "id": "gabinete-central-derecho/tacos"
+    }
+   ],
+   "id": "gabinete-central-derecho"
+  },
+  {
+   "nombre": "Gabinete derecho estribo",
+   "items": [
+    {
+     "nombre": "Galones con combustible (gasolina)",
+     "cantidad": 2,
+     "id": "gabinete-derecho-estribo/galones-con-combustible-gasolina"
+    },
+    {
+     "nombre": "Mandarria de 4 lb",
+     "cantidad": 2,
+     "id": "gabinete-derecho-estribo/mandarria-de-4-lb"
+    },
+    {
+     "nombre": "Galón de cadenol",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/galon-de-cadenol"
+    },
+    {
+     "nombre": "¼ de aceite 2 tiempos",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/14-de-aceite-2-tiempos"
+    },
+    {
+     "nombre": "Martillo de caucho",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/martillo-de-caucho"
+    },
+    {
+     "nombre": "Llave espanner",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/llave-espanner"
+    },
+    {
+     "nombre": "Reducción de 3\" a 2½\" con oreja",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/reduccion-de-3-a-212-con-oreja"
+    },
+    {
+     "nombre": "Reducción de 3\" a 2½\" lisa",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/reduccion-de-3-a-212-lisa"
+    },
+    {
+     "nombre": "Serrucho curvo",
+     "cantidad": 1,
+     "id": "gabinete-derecho-estribo/serrucho-curvo"
+    },
+    {
+     "nombre": "Prensas",
+     "cantidad": 2,
+     "id": "gabinete-derecho-estribo/prensas"
+    }
+   ],
+   "id": "gabinete-derecho-estribo"
+  },
+  {
+   "nombre": "Bolso para herramienta",
+   "items": [
+    {
+     "nombre": "Alicates",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/alicates"
+    },
+    {
+     "nombre": "Cortafrío",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/cortafrio"
+    },
+    {
+     "nombre": "Llave 6",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-6"
+    },
+    {
+     "nombre": "Llave 7",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-7"
+    },
+    {
+     "nombre": "Llave 8",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-8"
+    },
+    {
+     "nombre": "Llave 9",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-9"
+    },
+    {
+     "nombre": "Llave 10",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-10"
+    },
+    {
+     "nombre": "Llave 11",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-11"
+    },
+    {
+     "nombre": "Llave 13",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-13"
+    },
+    {
+     "nombre": "Llave 14",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-14"
+    },
+    {
+     "nombre": "Llave 17",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-17"
+    },
+    {
+     "nombre": "Llave 22",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/llave-22"
+    },
+    {
+     "nombre": "Hombre solo",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/hombre-solo"
+    },
+    {
+     "nombre": "Puntero",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/puntero"
+    },
+    {
+     "nombre": "Cincel",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/cincel"
+    },
+    {
+     "nombre": "Extensión para gato hidráulico",
+     "cantidad": 2,
+     "id": "bolso-para-herramienta/extension-para-gato-hidraulico"
+    },
+    {
+     "nombre": "Destornillador de pala",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/destornillador-de-pala"
+    },
+    {
+     "nombre": "Destornillador de estría",
+     "cantidad": 2,
+     "id": "bolso-para-herramienta/destornillador-de-estria"
+    },
+    {
+     "nombre": "Martillo",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/martillo"
+    },
+    {
+     "nombre": "Tijera cortalámina",
+     "cantidad": 1,
+     "id": "bolso-para-herramienta/tijera-cortalamina"
+    }
+   ],
+   "id": "bolso-para-herramienta"
+  },
+  {
+   "nombre": "Exterior · lado derecho",
+   "items": [
+    {
+     "nombre": "Escala de 11,40 m (3 secciones)",
+     "cantidad": 1,
+     "id": "exterior-lado-derecho/escala-de-11-40-m-3-secciones"
+    },
+    {
+     "nombre": "Escala de una sección",
+     "cantidad": 1,
+     "id": "exterior-lado-derecho/escala-de-una-seccion"
+    },
+    {
+     "nombre": "Botella Survivair (4500 psi)",
+     "cantidad": 2,
+     "id": "exterior-lado-derecho/botella-survivair-4500-psi"
+    },
+    {
+     "nombre": "Tramo de succión de 2½\"",
+     "cantidad": 1,
+     "id": "exterior-lado-derecho/tramo-de-succion-de-212"
+    }
+   ],
+   "id": "exterior-lado-derecho"
+  },
+  {
+   "nombre": "Exterior · lado izquierdo",
+   "items": [
+    {
+     "nombre": "Tramo de succión de 2½\"",
+     "cantidad": 1,
+     "id": "exterior-lado-izquierdo/tramo-de-succion-de-212"
+    },
+    {
+     "nombre": "Botella Survivair (4500 psi)",
+     "cantidad": 2,
+     "id": "exterior-lado-izquierdo/botella-survivair-4500-psi"
+    }
+   ],
+   "id": "exterior-lado-izquierdo"
+  },
+  {
+   "nombre": "Parte superior",
+   "items": [
+    {
+     "nombre": "Monitor con pitón de 4 secciones, libre salida 2½\" a 1\"",
+     "cantidad": 1,
+     "id": "parte-superior/monitor-con-piton-de-4-secciones-libre-salida-21"
+    }
+   ],
+   "id": "parte-superior"
+  },
+  {
+   "nombre": "Preconectada #1",
+   "items": [
+    {
+     "nombre": "Tramo en lona de 1½\"",
+     "cantidad": 3,
+     "id": "preconectada-1/tramo-en-lona-de-112"
+    },
+    {
+     "nombre": "Pitón galonaje tipo pistola convertidor",
+     "cantidad": 1,
+     "id": "preconectada-1/piton-galonaje-tipo-pistola-convertidor"
+    }
+   ],
+   "id": "preconectada-1"
+  },
+  {
+   "nombre": "Preconectada #2",
+   "items": [
+    {
+     "nombre": "Tramo en lona de 1½\"",
+     "cantidad": 2,
+     "id": "preconectada-2/tramo-en-lona-de-112"
+    },
+    {
+     "nombre": "Pitón galonaje tipo pistola",
+     "cantidad": 1,
+     "id": "preconectada-2/piton-galonaje-tipo-pistola"
+    }
+   ],
+   "id": "preconectada-2"
+  },
+  {
+   "nombre": "Cama de mangueras",
+   "items": [
+    {
+     "nombre": "Tramos en lona de 1½\" de 100 pies",
+     "cantidad": 3,
+     "id": "cama-de-mangueras/tramos-en-lona-de-112-de-100-pies"
+    },
+    {
+     "nombre": "Tramos en lona de 1½\" de 50 pies",
+     "cantidad": 11,
+     "id": "cama-de-mangueras/tramos-en-lona-de-112-de-50-pies"
+    },
+    {
+     "nombre": "Tramos en lona de 2½\" de 50 pies",
+     "cantidad": 6,
+     "id": "cama-de-mangueras/tramos-en-lona-de-212-de-50-pies"
+    },
+    {
+     "nombre": "Tramos en lona de 2½\" de 100 pies",
+     "cantidad": 5,
+     "id": "cama-de-mangueras/tramos-en-lona-de-212-de-100-pies"
+    },
+    {
+     "nombre": "Contenedor kit de derrames",
+     "cantidad": 1,
+     "id": "cama-de-mangueras/contenedor-kit-de-derrames"
+    },
+    {
+     "nombre": "Bolso cuerda de trabajo",
+     "cantidad": 1,
+     "id": "cama-de-mangueras/bolso-cuerda-de-trabajo"
+    },
+    {
+     "nombre": "Pértiga",
+     "cantidad": 1,
+     "id": "cama-de-mangueras/pertiga"
+    }
+   ],
+   "id": "cama-de-mangueras"
+  }
+ ]
+}
