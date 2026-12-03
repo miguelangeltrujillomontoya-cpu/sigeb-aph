@@ -1,7 +1,7 @@
 // Service worker: guarda la app para abrirla sin internet (Android e iPhone).
 // Al publicar una versión nueva, cambie VERSION para que los celulares la descarguen.
 // Si agrega un archivo .js o .json a la app, agréguelo también a ARCHIVOS.
-const VERSION = 'aph-v0.2.1';
+const VERSION = 'aph-v0.2.2';
 const ARCHIVOS = [
   './', 'index.html', 'manifest.webmanifest', 'esquema_aph.json', 'catalogo_inicial.json',
   'css/app.css',

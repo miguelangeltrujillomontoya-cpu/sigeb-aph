@@ -68,6 +68,7 @@ function registrarServiceWorker() {
           await guardarLuego.ahora();
           await INV.guardarYa();
           if (sucio) { aviso('No se pudo guardar el APH abierto; no se actualiza todavía.', 'error'); return; }
+          pidioActualizar = true;
           sw.postMessage('actualizar');
         } }, 'Actualizar'));
       document.body.append(barra);
@@ -80,9 +81,14 @@ function registrarServiceWorker() {
       });
     });
   }).catch(e => console.warn('Service worker:', e));
+  // Sólo se recarga cuando el usuario tocó "Actualizar". En la primera instalación el service worker también toma
+  // el control (clients.claim) y una recarga ahí borraría lo que se está escribiendo.
   let recargando = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!recargando) { recargando = true; location.reload(); } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (pidioActualizar && !recargando) { recargando = true; location.reload(); }
+  });
 }
+let pidioActualizar = false;
 
 // ---------------------------------------------------------------------------------------
 // Rutas
